@@ -1,0 +1,14 @@
+# Dados não vão para o GitHub: são grandes e qualquer pessoa pode baixá-los de novo com os scripts
+data/raw/**
+data/interim/**
+data/processed/**
+!data/**/.gitkeep
+
+# Credenciais
+.env
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+# Torna a pasta src/fuel_intel um pacote Python instalável.
+# Depois de "pip install -e .", qualquer script consegue fazer "import fuel_intel".
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fuel-intel"
+version = "0.1.0"
+description = "Fuel Intelligence: inteligência de mercado de combustíveis no Brasil com dados públicos"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]

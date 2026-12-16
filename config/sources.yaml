@@ -1,0 +1,87 @@
+# Catálogo de fontes do Fuel Intelligence.
+# Cada fonte diz de onde vem, em que formato, com que frequência e onde fica salva.
+# Os scripts de ingestão leem este arquivo: mudou a URL, muda só aqui.
+
+anp_precos_semestral:
+  descricao: Série histórica de preços de combustíveis automotivos por posto (coleta semanal, arquivo por semestre)
+  pagina: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis
+  url_base: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsas/ca
+  # Padrão do nome: ca-AAAA-SS (SS = 01 ou 02). Até 2021 é .csv; de 2022 em diante é .zip
+  formato: csv ate 2021, zip a partir de 2022
+  periodicidade: semestral (dados semanais)
+  ano_inicio_mvp: 2019
+  destino: data/raw/anp/precos/semestral
+  # Períodos cujo nome no portal foge do padrão (conferido na página da ANP em 16/12/2026).
+  # O arquivo local continua com o nome padrão (ca-2022-01.zip), para o resto do projeto não depender disso.
+  excecoes:
+    "2022-01": precos-semestrais-ca.zip
+
+anp_glp_semestral:
+  descricao: Série histórica de preços de GLP P13 por revenda (arquivo por semestre)
+  url_base: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsas/glp
+  formato: csv
+  periodicidade: semestral (dados semanais)
+  destino: data/raw/anp/precos/glp
+
+anp_postos:
+  descricao: Dados cadastrais dos revendedores varejistas de combustíveis automotivos
+  pagina: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-cadastrais-dos-revendedores-varejistas-de-combustiveis-automotivos
+  url: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/arquivos-dados-cadastrais-dos-revendedores-varejistas-de-combustiveis-automotivos/dados-cadastrais-revendedores-varejistas-combustiveis-automoveis.csv
+  formato: csv
+  periodicidade: retrato atualizado com frequência (sem histórico)
+  destino: data/raw/anp/postos
+
+anp_vendas:
+  descricao: Vendas de derivados de petróleo e biocombustíveis (UF/mês e município/ano)
+  pagina: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/vendas-de-derivados-de-petroleo-e-biocombustiveis
+  formato: csv
+  periodicidade: mensal (UF) e anual (município)
+  destino: data/raw/anp/vendas
+
+ibge:
+  descricao: Municípios, população, PIB municipal e malhas
+  pagina: https://servicodados.ibge.gov.br/api/docs/
+  formato: json (API REST)
+  destino: data/raw/ibge
+
+bcb_sgs:
+  descricao: Séries do Banco Central (câmbio, IPCA)
+  url_padrao: https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados?formato=json&dataInicial={inicio}&dataFinal={fim}
+  limite: no máximo 10 anos por chamada
+  destino: data/raw/bcb
+
+tributos_icms:
+  descricao: ICMS ad rem e PMPF (tabela montada a partir dos convênios CONFAZ)
+  pagina: https://www.confaz.fazenda.gov.br/
+  formato: csv montado manualmente, com fonte em cada linha
+  destino: data/raw/tributos
+
+osm_postos:
+  descricao: Postos (amenity=fuel) do OpenStreetMap
+  pagina: https://wiki.openstreetmap.org/wiki/Overpass_API
+  formato: json (Overpass) ou pbf (Geofabrik)
+  licenca: ODbL, exige atribuição "© OpenStreetMap contributors"
+  destino: data/raw/osm
+
+# --- Detalhes usados pelo script 03 (bases complementares da ANP) ---
+anp_precos_mensal:
+  descricao: Arquivos mensais de preços, para os meses ainda não cobertos por um arquivo semestral
+  url_base: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan
+  # Padrão observado em 2026: dsan/2026/11-gasolina-etanol.csv, 11-diesel-gnv.csv, 11-glp.csv
+  arquivos_por_mes: [gasolina-etanol, diesel-gnv, glp]
+  destino: data/raw/anp/precos/mensal
+  # Meses cujo nome no portal foge do padrão {mes}-{produto}.csv (conferido em 16/12/2026).
+  # Marcadores: {ano}, {mes} e {produto}.
+  excecoes:
+    "2026-07": "{mes}-dados-abertos-precos-{produto}.csv"
+    "2026-08": "{mes}-dados-abertos-precos-{ano}-{mes}-{produto}.csv"
+    "2026-09": "{mes}-dados-abertos-precos-{ano}-{mes}-{produto}.csv"
+
+anp_vendas_arquivos:
+  url_base: https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/vdpb
+  uf_mensal: vendas-derivados-petroleo-e-etanol/vendas-combustiveis-m3-1990-2025.csv
+  municipio_anual:
+    - vaehdpm/gasolina-c/vendas-anuais-de-gasolina-c-por-municipio.csv
+    - vaehdpm/etanol-hidratado/vendas-anuais-de-etanol-hidratado-por-municipio.csv
+    - vaehdpm/oleo-diesel/vendas-anuais-de-oleo-diesel-por-municipio.csv
+    - vaehdpm/glp/vendas-anuais-de-glp-por-municipio.csv

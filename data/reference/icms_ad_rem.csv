@@ -1,0 +1,13 @@
+produto,unidade,valor,vigencia_inicio,norma,fonte_url,tipo_dado,observacao
+DIESEL_BIODIESEL,R$/litro,0.9456,2023-05-01,Convênio ICMS 199/2022,https://www.ibet.com.br/da-isencao-a-reoneracao-integral-veja-como-foi-o-vaivem-dos-impostos-sobre-combustiveis-desde-2021/,Real,início do ICMS monofásico ad rem no diesel
+GASOLINA_ANIDRO,R$/litro,1.22,2023-06-01,Convênio ICMS 15/2023,https://www.ibet.com.br/da-isencao-a-reoneracao-integral-veja-como-foi-o-vaivem-dos-impostos-sobre-combustiveis-desde-2021/,Real,início do ICMS monofásico ad rem na gasolina
+GASOLINA_ANIDRO,R$/litro,1.3721,2024-02-01,Convênio ICMS 15/2023 (atualização),https://www.ibet.com.br/da-isencao-a-reoneracao-integral-veja-como-foi-o-vaivem-dos-impostos-sobre-combustiveis-desde-2021/,Real,
+DIESEL_BIODIESEL,R$/litro,1.0635,2024-02-01,Convênio ICMS 199/2022 (atualização),https://www.ibet.com.br/da-isencao-a-reoneracao-integral-veja-como-foi-o-vaivem-dos-impostos-sobre-combustiveis-desde-2021/,Real,
+GASOLINA_ANIDRO,R$/litro,1.47,2025-02-01,Convênio ICMS 15/2023 (atualização),https://agenciabrasil.ebc.com.br/economia/noticia/2025-01/preco-de-combustiveis-sobe-partir-deste-sabado,Real,
+DIESEL_BIODIESEL,R$/litro,1.12,2025-02-01,Convênio ICMS 199/2022 (atualização),https://agenciabrasil.ebc.com.br/economia/noticia/2025-01/preco-de-combustiveis-sobe-partir-deste-sabado,Real,
+GASOLINA_ANIDRO,R$/litro,1.57,2026-01-01,Convênio ICMS 112/2025,https://comsefaz.org.br/novo/confaz-atualiza-aliquotas-ad-rem-sobre-combustiveis-para-2026/,Real,CONFERIR data de início no texto do convênio (janeiro ou fevereiro)
+DIESEL_BIODIESEL,R$/litro,1.17,2026-01-01,Convênio ICMS 113/2025,https://comsefaz.org.br/novo/confaz-atualiza-aliquotas-ad-rem-sobre-combustiveis-para-2026/,Real,CONFERIR data de início no texto do convênio (janeiro ou fevereiro)
+GLP,R$/kg,1.47,2026-01-01,Convênio ICMS 113/2025,https://comsefaz.org.br/novo/confaz-atualiza-aliquotas-ad-rem-sobre-combustiveis-para-2026/,Real,valor por kg; botijão P13 = 13 kg. CONFERIR data de início
+GASOLINA_ANIDRO,R$/litro,1.64,2027-02-01,Convênio ICMS 127/2026,https://comsefaz.org.br/novo/wp-content/uploads/2026/10/Nota-ad-rem-2027-1.pdf,Real,vigência futura
+DIESEL_BIODIESEL,R$/litro,1.30,2027-02-01,Convênio ICMS 128/2026,https://comsefaz.org.br/novo/wp-content/uploads/2026/10/Nota-ad-rem-2027-1.pdf,Real,vigência futura
+GLP,R$/kg,1.54,2027-02-01,Convênio ICMS 128/2026,https://comsefaz.org.br/novo/wp-content/uploads/2026/10/Nota-ad-rem-2027-1.pdf,Real,vigência futura

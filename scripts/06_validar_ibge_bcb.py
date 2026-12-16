@@ -2,7 +2,8 @@
 Passo 1.5 (validação) — Confere os dados do IBGE e do Banco Central sem alterá-los.
 
 Critérios:
-- municípios: 5.570 (número oficial de municípios do Brasil);
+- códigos de município: 5.571 = 5.569 municípios + Distrito Federal + Fernando de Noronha
+  (Boa Esperança do Norte/MT foi instalado em 01/01/2025, por isso falta nos anos anteriores);
 - população e PIB: ~5.570 municípios por ano, com o total nacional para conferir com o IBGE;
 - malha: ~5.570 polígonos;
 - BCB: primeira e última data de cada série e buracos suspeitos (dólar: mais de 5 dias sem cotação).
@@ -26,7 +27,7 @@ def validar_ibge() -> None:
     print("=== IBGE ===")
     mun = IBGE / "municipios.json"
     if mun.exists():
-        print(f"Municípios: {len(ler(mun))} (esperado: 5570)")
+        print(f"Municípios: {len(ler(mun))} (esperado: 5571)")
     else:
         print("Municípios: arquivo não encontrado")
 

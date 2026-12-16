@@ -12,3 +12,8 @@ data/processed/**
 __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
+
+# Arquivos de sistema
+desktop.ini
+Thumbs.db
+.DS_Store

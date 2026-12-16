@@ -19,6 +19,10 @@ PASTAS = [RAIZ / "data" / "raw", RAIZ / "data" / "reference"]
 MANIFESTO = RAIZ / "data" / "raw" / "manifesto_downloads.csv"
 SAIDA = RAIZ / "docs" / "data_catalog.md"
 
+# Arquivos que não são dados: controle do projeto e arquivos de sistema do Windows/macOS
+# (desktop.ini e Thumbs.db aparecem sozinhos em pastas sincronizadas, como OneDrive).
+IGNORAR = {".gitkeep", "manifesto_downloads.csv", "desktop.ini", "Thumbs.db", ".DS_Store"}
+
 
 def contar_registros(arq: Path) -> str:
     """Linhas de dados (CSV), elementos (JSON) ou polígonos (GeoJSON)."""
@@ -53,7 +57,7 @@ def main() -> None:
     linhas = []
     for pasta in PASTAS:
         for arq in sorted(pasta.rglob("*")):
-            if not arq.is_file() or arq.name in (".gitkeep", "manifesto_downloads.csv") or arq.suffix in (".part", ".md"):
+            if not arq.is_file() or arq.name in IGNORAR or arq.suffix in (".part", ".md"):
                 continue
             rel = arq.relative_to(RAIZ).as_posix()
             info = ultimo.get(rel, {})

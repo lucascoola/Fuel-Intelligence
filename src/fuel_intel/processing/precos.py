@@ -28,7 +28,11 @@ from fuel_intel.ingestion.anp_precos import RAIZ
 
 log = logging.getLogger(__name__)
 
-ENTRADAS = [RAIZ / "data" / "raw" / "anp" / "precos" / "semestral", RAIZ / "data" / "raw" / "anp" / "precos" / "mensal"]
+ENTRADAS = [
+    RAIZ / "data" / "raw" / "anp" / "precos" / "semestral",
+    RAIZ / "data" / "raw" / "anp" / "precos" / "glp",
+    RAIZ / "data" / "raw" / "anp" / "precos" / "mensal",
+]
 SAIDA = RAIZ / "data" / "interim" / "precos"
 RELATORIO = RAIZ / "reports" / "qualidade_precos.csv"
 

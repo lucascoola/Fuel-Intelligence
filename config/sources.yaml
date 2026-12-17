@@ -22,6 +22,10 @@ anp_glp_semestral:
   formato: csv
   periodicidade: semestral (dados semanais)
   destino: data/raw/anp/precos/glp
+  # Nomes fora do padrão glp-AAAA-SS.csv (conferido na página da ANP em 16/12/2026)
+  excecoes:
+    "2021-01": precos-semestrais-glp2021-01.csv
+    "2022-01": precos-semestrais-glp-2022-01.csv
 
 anp_postos:
   descricao: Dados cadastrais dos revendedores varejistas de combustíveis automotivos

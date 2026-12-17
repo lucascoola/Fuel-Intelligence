@@ -1,0 +1,17 @@
+uf,nome_fonte,nome_ibge,motivo,fonte_url
+RN,Assu,Assu,grafia diferente (semelhança 0.75) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+PA,Santa Izabel do Para,Santa Izabel do Para,grafia diferente (semelhança 0.94) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+RO,ESPIGAO D'OESTE,Espigao D'Oeste,grafia diferente (semelhança 0.96) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+GO,BOM JESUS DE GOIAS,BOM JESUS DE GOIAS,grafia diferente (semelhança 0.70) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+MT,SANTO ANTONIO DO LEVERGER,Santo Antonio de Leverger,grafia diferente (semelhança 0.95) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+MA,RIBEIRAOZINHO DO MARANHAO,Ribeiraozinho do Maranhao,grafia diferente (semelhança 0.73) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+BA,JIQUIRICA,Jiquirica,grafia diferente (semelhança 0.89) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+BA,MUQUEM DE SAO FRANCISCO,Muquem do Sao Francisco,grafia diferente (semelhança 0.95) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+BA,SANTA TEREZINHA,Santa Terezinha,grafia diferente (semelhança 0.93) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+RR,SAO LUIZ DO ANAUA,Sao Luiz do Anaua,grafia diferente (semelhança 0.67) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+RN,BARAUNA,Barauna,grafia diferente (semelhança 0.53) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+TO,COUTO DE MAGALHAES,Couto Magalhaes,grafia diferente (semelhança 0.93) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+MG,SAO TOME DAS LETRAS,Sao Tome das Letras,grafia diferente (semelhança 0.97) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+SP,FLORINEA,Florinea,grafia diferente (semelhança 0.88) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+MG,BARAO DE MONTE ALTO,Barao do Monte Alto,grafia diferente (semelhança 0.94) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+TO,PORTO ALEGRE DO TOCANTINS,Porto Alegre do Tocantins,grafia diferente (semelhança 0.60) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios

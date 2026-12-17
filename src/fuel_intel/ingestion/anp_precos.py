@@ -71,16 +71,24 @@ def semestres(ano_inicio: int, ano_fim: int, hoje: date | None = None) -> list[t
     return resultado
 
 
-def montar_lista(ano_inicio: int, ano_fim: int) -> list[ArquivoRemoto]:
-    """Gera a URL e o caminho de destino de cada arquivo semestral."""
-    cfg = carregar_config("anp_precos_semestral")
+# Séries semestrais: chave no sources.yaml -> (prefixo do arquivo, usa .zip a partir de 2022?)
+SERIES_SEMESTRAIS = {
+    "anp_precos_semestral": ("ca", True),   # combustíveis automotivos
+    "anp_glp_semestral": ("glp", False),    # GLP P13 (sempre .csv)
+}
+
+
+def montar_lista(ano_inicio: int, ano_fim: int, chave: str = "anp_precos_semestral") -> list[ArquivoRemoto]:
+    """Gera a URL e o caminho de destino de cada arquivo semestral da série 'chave'."""
+    cfg = carregar_config(chave)
+    prefixo, usa_zip = SERIES_SEMESTRAIS[chave]
     pasta = RAIZ / cfg["destino"]
     arquivos = []
     excecoes = cfg.get("excecoes", {})
     for ano, sem in semestres(ano_inicio, ano_fim):
         periodo = f"{ano}-{sem:02d}"
-        ext = "zip" if ano >= ANO_INICIO_ZIP else "csv"
-        nome = f"ca-{periodo}.{ext}"            # nome local: sempre padronizado
+        ext = "zip" if usa_zip and ano >= ANO_INICIO_ZIP else "csv"
+        nome = f"{prefixo}-{periodo}.{ext}"      # nome local: sempre padronizado
         nome_remoto = excecoes.get(periodo, nome)  # nome no portal: às vezes diferente
         arquivos.append(
             ArquivoRemoto(url=f"{cfg['url_base']}/{nome_remoto}", destino=pasta / nome, periodo=periodo)
@@ -168,12 +176,14 @@ def baixar(arq: ArquivoRemoto, tentativas: int = 5, forcar: bool = False) -> str
 
 
 def executar(ano_inicio: int, ano_fim: int, forcar: bool = False) -> dict[str, int]:
-    """Baixa todos os semestres do intervalo e devolve a contagem por status."""
+    """Baixa todos os semestres do intervalo (automotivos e GLP) e devolve a contagem por status."""
     contagem: dict[str, int] = {}
-    for arq in montar_lista(ano_inicio, ano_fim):
-        status = baixar(arq, forcar=forcar)
-        if status in ("baixado", "nao_publicado", "erro"):
-            registrar_manifesto(arq, status)
-        contagem[status] = contagem.get(status, 0) + 1
-        time.sleep(1)  # pausa de cortesia entre downloads para não sobrecarregar o portal
+    for chave in SERIES_SEMESTRAIS:
+        for arq in montar_lista(ano_inicio, ano_fim, chave):
+            status = baixar(arq, forcar=forcar)
+            if status in ("baixado", "nao_publicado", "erro"):
+                registrar_manifesto(arq, status, fonte=chave)
+            contagem[status] = contagem.get(status, 0) + 1
+            if status != "ja_existia":
+                time.sleep(1)  # pausa de cortesia entre downloads para não sobrecarregar o portal
     return contagem

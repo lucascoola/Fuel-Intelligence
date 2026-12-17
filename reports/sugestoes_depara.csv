@@ -1,0 +1,4 @@
+uf,nome_fonte,nome_ibge,motivo,fonte_url
+RR,SAO LUIZ,São Luiz do Anauá,grafia diferente (semelhança 0.67) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+RN,BOA SAUDE,Baraúna,grafia diferente (semelhança 0.53) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios
+TO,FORTALEZA DO TABOCAO,Porto Alegre do Tocantins,grafia diferente (semelhança 0.60) - CONFERIR,https://servicodados.ibge.gov.br/api/v1/localidades/municipios

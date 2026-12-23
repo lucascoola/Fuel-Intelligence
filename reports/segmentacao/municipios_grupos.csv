@@ -1,0 +1,1754 @@
+﻿cod_ibge,nome,uf,regiao,populacao,grupo,nome_grupo
+1100015,Alta Floresta D'Oeste,RO,N,22724,0,"Pequenas, baixa renda, baixo volume"
+1100023,Ariquemes,RO,N,109731,1,"Pequenas, renda alta, volume médio"
+1100049,Cacoal,RO,N,98884,1,"Pequenas, renda alta, volume médio"
+1100098,Espigão D'Oeste,RO,N,32960,0,"Pequenas, baixa renda, baixo volume"
+1100106,Guajará-Mirim,RO,N,43633,3,"Pequenas, renda média-baixa, volume intermediário"
+1100114,Jaru,RO,N,55774,1,"Pequenas, renda alta, volume médio"
+1100122,Ji-Paraná,RO,N,140800,1,"Pequenas, renda alta, volume médio"
+1100130,Machadinho D'Oeste,RO,N,34229,0,"Pequenas, baixa renda, baixo volume"
+1100155,Ouro Preto do Oeste,RO,N,38686,0,"Pequenas, baixa renda, baixo volume"
+1100189,Pimenta Bueno,RO,N,39377,1,"Pequenas, renda alta, volume médio"
+1100205,Porto Velho,RO,N,520379,2,Grandes cidades
+1100254,Presidente Médici,RO,N,20372,1,"Pequenas, renda alta, volume médio"
+1100288,Rolim de Moura,RO,N,63336,1,"Pequenas, renda alta, volume médio"
+1100304,Vilhena,RO,N,110708,2,Grandes cidades
+1100320,São Miguel do Guaporé,RO,N,22343,1,"Pequenas, renda alta, volume médio"
+1100338,Nova Mamoré,RO,N,28894,0,"Pequenas, baixa renda, baixo volume"
+1100452,Buritis,RO,N,30573,1,"Pequenas, renda alta, volume médio"
+1100809,Candeias do Jamari,RO,N,24454,1,"Pequenas, renda alta, volume médio"
+1200104,Brasiléia,AC,N,28198,3,"Pequenas, renda média-baixa, volume intermediário"
+1200203,Cruzeiro do Sul,AC,N,99404,0,"Pequenas, baixa renda, baixo volume"
+1200302,Feijó,AC,N,37874,0,"Pequenas, baixa renda, baixo volume"
+1200336,Mâncio Lima,AC,N,20616,0,"Pequenas, baixa renda, baixo volume"
+1200401,Rio Branco,AC,N,390058,2,Grandes cidades
+1200450,Senador Guiomard,AC,N,22447,1,"Pequenas, renda alta, volume médio"
+1200500,Sena Madureira,AC,N,44170,3,"Pequenas, renda média-baixa, volume intermediário"
+1200609,Tarauacá,AC,N,47090,0,"Pequenas, baixa renda, baixo volume"
+1300144,Apuí,AM,N,21971,0,"Pequenas, baixa renda, baixo volume"
+1300300,Autazes,AM,N,46641,0,"Pequenas, baixa renda, baixo volume"
+1300508,Barreirinha,AM,N,34025,0,"Pequenas, baixa renda, baixo volume"
+1300607,Benjamin Constant,AM,N,41261,0,"Pequenas, baixa renda, baixo volume"
+1300631,Beruri,AM,N,22842,3,"Pequenas, renda média-baixa, volume intermediário"
+1300680,Boa Vista do Ramos,AM,N,27052,0,"Pequenas, baixa renda, baixo volume"
+1300706,Boca do Acre,AM,N,39176,0,"Pequenas, baixa renda, baixo volume"
+1300805,Borba,AM,N,34836,0,"Pequenas, baixa renda, baixo volume"
+1301001,Carauari,AM,N,31383,0,"Pequenas, baixa renda, baixo volume"
+1301100,Careiro,AM,N,32289,0,"Pequenas, baixa renda, baixo volume"
+1301159,Careiro da Várzea,AM,N,20081,0,"Pequenas, baixa renda, baixo volume"
+1301209,Coari,AM,N,73403,0,"Pequenas, baixa renda, baixo volume"
+1301308,Codajás,AM,N,24627,0,"Pequenas, baixa renda, baixo volume"
+1301407,Eirunepé,AM,N,36027,0,"Pequenas, baixa renda, baixo volume"
+1301605,Fonte Boa,AM,N,28491,0,"Pequenas, baixa renda, baixo volume"
+1301704,Humaitá,AM,N,64390,3,"Pequenas, renda média-baixa, volume intermediário"
+1301803,Ipixuna,AM,N,25792,0,"Pequenas, baixa renda, baixo volume"
+1301852,Iranduba,AM,N,70248,3,"Pequenas, renda média-baixa, volume intermediário"
+1301902,Itacoatiara,AM,N,115218,0,"Pequenas, baixa renda, baixo volume"
+1302306,Jutaí,AM,N,28712,0,"Pequenas, baixa renda, baixo volume"
+1302405,Lábrea,AM,N,50040,0,"Pequenas, baixa renda, baixo volume"
+1302504,Manacapuru,AM,N,113042,3,"Pequenas, renda média-baixa, volume intermediário"
+1302603,Manaus,AM,N,2327101,2,Grandes cidades
+1302702,Manicoré,AM,N,58557,0,"Pequenas, baixa renda, baixo volume"
+1302900,Maués,AM,N,67021,0,"Pequenas, baixa renda, baixo volume"
+1303007,Nhamundá,AM,N,21394,0,"Pequenas, baixa renda, baixo volume"
+1303106,Nova Olinda do Norte,AM,N,27965,0,"Pequenas, baixa renda, baixo volume"
+1303304,Novo Aripuanã,AM,N,25506,0,"Pequenas, baixa renda, baixo volume"
+1303403,Parintins,AM,N,101754,0,"Pequenas, baixa renda, baixo volume"
+1303502,Pauini,AM,N,20330,0,"Pequenas, baixa renda, baixo volume"
+1303536,Presidente Figueiredo,AM,N,33580,0,"Pequenas, baixa renda, baixo volume"
+1303569,Rio Preto da Eva,AM,N,25342,3,"Pequenas, renda média-baixa, volume intermediário"
+1303700,Santo Antônio do Içá,AM,N,30987,0,"Pequenas, baixa renda, baixo volume"
+1303809,São Gabriel da Cachoeira,AM,N,58359,0,"Pequenas, baixa renda, baixo volume"
+1303908,São Paulo de Olivença,AM,N,35619,3,"Pequenas, renda média-baixa, volume intermediário"
+1304062,Tabatinga,AM,N,74384,3,"Pequenas, renda média-baixa, volume intermediário"
+1304104,Tapauá,AM,N,20849,0,"Pequenas, baixa renda, baixo volume"
+1304203,Tefé,AM,N,81046,0,"Pequenas, baixa renda, baixo volume"
+1304237,Tonantins,AM,N,20417,0,"Pequenas, baixa renda, baixo volume"
+1304401,Urucurituba,AM,N,26373,0,"Pequenas, baixa renda, baixo volume"
+1400050,Alto Alegre,RR,N,24135,0,"Pequenas, baixa renda, baixo volume"
+1400100,Boa Vista,RR,N,500965,2,Grandes cidades
+1400175,Cantá,RR,N,21659,0,"Pequenas, baixa renda, baixo volume"
+1400209,Caracaraí,RR,N,23061,0,"Pequenas, baixa renda, baixo volume"
+1400308,Mucajaí,RR,N,20398,0,"Pequenas, baixa renda, baixo volume"
+1400456,Pacaraima,RR,N,24132,3,"Pequenas, renda média-baixa, volume intermediário"
+1400472,Rorainópolis,RR,N,38840,3,"Pequenas, renda média-baixa, volume intermediário"
+1500107,Abaetetuba,PA,N,173638,3,"Pequenas, renda média-baixa, volume intermediário"
+1500206,Acará,PA,N,63503,3,"Pequenas, renda média-baixa, volume intermediário"
+1500305,Afuá,PA,N,40692,3,"Pequenas, renda média-baixa, volume intermediário"
+1500404,Alenquer,PA,N,76889,3,"Pequenas, renda média-baixa, volume intermediário"
+1500503,Almeirim,PA,N,36545,3,"Pequenas, renda média-baixa, volume intermediário"
+1500602,Altamira,PA,N,140450,2,Grandes cidades
+1500701,Anajás,PA,N,30482,3,"Pequenas, renda média-baixa, volume intermediário"
+1500800,Ananindeua,PA,N,510563,2,Grandes cidades
+1500859,Anapu,PA,N,36304,3,"Pequenas, renda média-baixa, volume intermediário"
+1500909,Augusto Corrêa,PA,N,48216,0,"Pequenas, baixa renda, baixo volume"
+1500958,Aurora do Pará,PA,N,24070,3,"Pequenas, renda média-baixa, volume intermediário"
+1501105,Bagre,PA,N,35640,3,"Pequenas, renda média-baixa, volume intermediário"
+1501204,Baião,PA,N,57717,3,"Pequenas, renda média-baixa, volume intermediário"
+1501303,Barcarena,PA,N,140756,1,"Pequenas, renda alta, volume médio"
+1501402,Belém,PA,N,1396157,2,Grandes cidades
+1501501,Benevides,PA,N,69703,1,"Pequenas, renda alta, volume médio"
+1501709,Bragança,PA,N,133268,3,"Pequenas, renda média-baixa, volume intermediário"
+1501725,Brasil Novo,PA,N,27635,0,"Pequenas, baixa renda, baixo volume"
+1501782,Breu Branco,PA,N,46792,0,"Pequenas, baixa renda, baixo volume"
+1501808,Breves,PA,N,117028,0,"Pequenas, baixa renda, baixo volume"
+1501907,Bujaru,PA,N,25019,3,"Pequenas, renda média-baixa, volume intermediário"
+1502004,Cachoeira do Arari,PA,N,25683,3,"Pequenas, renda média-baixa, volume intermediário"
+1502103,Cametá,PA,N,145843,0,"Pequenas, baixa renda, baixo volume"
+1502152,Canaã dos Carajás,PA,N,92311,1,"Pequenas, renda alta, volume médio"
+1502202,Capanema,PA,N,75791,3,"Pequenas, renda média-baixa, volume intermediário"
+1502301,Capitão Poço,PA,N,60663,3,"Pequenas, renda média-baixa, volume intermediário"
+1502400,Castanhal,PA,N,210592,2,Grandes cidades
+1502509,Chaves,PA,N,21514,0,"Pequenas, baixa renda, baixo volume"
+1502707,Conceição do Araguaia,PA,N,47187,0,"Pequenas, baixa renda, baixo volume"
+1502756,Concórdia do Pará,PA,N,28253,3,"Pequenas, renda média-baixa, volume intermediário"
+1502772,Curionópolis,PA,N,21088,0,"Pequenas, baixa renda, baixo volume"
+1502806,Curralinho,PA,N,37164,0,"Pequenas, baixa renda, baixo volume"
+1502905,Curuçá,PA,N,45330,3,"Pequenas, renda média-baixa, volume intermediário"
+1502939,Dom Eliseu,PA,N,63306,3,"Pequenas, renda média-baixa, volume intermediário"
+1502954,Eldorado do Carajás,PA,N,29154,0,"Pequenas, baixa renda, baixo volume"
+1503077,Garrafão do Norte,PA,N,25565,0,"Pequenas, baixa renda, baixo volume"
+1503093,Goianésia do Pará,PA,N,26361,0,"Pequenas, baixa renda, baixo volume"
+1503101,Gurupá,PA,N,34344,0,"Pequenas, baixa renda, baixo volume"
+1503200,Igarapé-Açu,PA,N,37992,3,"Pequenas, renda média-baixa, volume intermediário"
+1503309,Igarapé-Miri,PA,N,69918,0,"Pequenas, baixa renda, baixo volume"
+1503457,Ipixuna do Pará,PA,N,28403,3,"Pequenas, renda média-baixa, volume intermediário"
+1503507,Irituia,PA,N,32780,0,"Pequenas, baixa renda, baixo volume"
+1503606,Itaituba,PA,N,136990,0,"Pequenas, baixa renda, baixo volume"
+1503705,Itupiranga,PA,N,52213,3,"Pequenas, renda média-baixa, volume intermediário"
+1503754,Jacareacanga,PA,N,27130,3,"Pequenas, renda média-baixa, volume intermediário"
+1503804,Jacundá,PA,N,37086,0,"Pequenas, baixa renda, baixo volume"
+1503903,Juruti,PA,N,54546,3,"Pequenas, renda média-baixa, volume intermediário"
+1504059,Mãe do Rio,PA,N,37881,3,"Pequenas, renda média-baixa, volume intermediário"
+1504208,Marabá,PA,N,293344,2,Grandes cidades
+1504307,Maracanã,PA,N,27054,3,"Pequenas, renda média-baixa, volume intermediário"
+1504406,Marapanim,PA,N,28210,3,"Pequenas, renda média-baixa, volume intermediário"
+1504422,Marituba,PA,N,119859,2,Grandes cidades
+1504455,Medicilândia,PA,N,28718,1,"Pequenas, renda alta, volume médio"
+1504505,Melgaço,PA,N,30305,3,"Pequenas, renda média-baixa, volume intermediário"
+1504604,Mocajuba,PA,N,28982,3,"Pequenas, renda média-baixa, volume intermediário"
+1504703,Moju,PA,N,92688,3,"Pequenas, renda média-baixa, volume intermediário"
+1504752,Mojuí dos Campos,PA,N,26305,0,"Pequenas, baixa renda, baixo volume"
+1504802,Monte Alegre,PA,N,64350,0,"Pequenas, baixa renda, baixo volume"
+1504901,Muaná,PA,N,50314,3,"Pequenas, renda média-baixa, volume intermediário"
+1504950,Nova Esperança do Piriá,PA,N,21346,0,"Pequenas, baixa renda, baixo volume"
+1505031,Novo Progresso,PA,N,37570,0,"Pequenas, baixa renda, baixo volume"
+1505064,Novo Repartimento,PA,N,63836,0,"Pequenas, baixa renda, baixo volume"
+1505106,Óbidos,PA,N,55774,3,"Pequenas, renda média-baixa, volume intermediário"
+1505205,Oeiras do Pará,PA,N,37078,0,"Pequenas, baixa renda, baixo volume"
+1505304,Oriximiná,PA,N,73301,3,"Pequenas, renda média-baixa, volume intermediário"
+1505437,Ourilândia do Norte,PA,N,35585,3,"Pequenas, renda média-baixa, volume intermediário"
+1505486,Pacajá,PA,N,43882,0,"Pequenas, baixa renda, baixo volume"
+1505502,Paragominas,PA,N,114128,2,Grandes cidades
+1505536,Parauapebas,PA,N,312427,2,Grandes cidades
+1505700,Ponta de Pedras,PA,N,25707,3,"Pequenas, renda média-baixa, volume intermediário"
+1505809,Portel,PA,N,68236,0,"Pequenas, baixa renda, baixo volume"
+1505908,Porto de Moz,PA,N,44552,3,"Pequenas, renda média-baixa, volume intermediário"
+1506005,Prainha,PA,N,39132,0,"Pequenas, baixa renda, baixo volume"
+1506138,Redenção,PA,N,93414,1,"Pequenas, renda alta, volume médio"
+1506187,Rondon do Pará,PA,N,57452,3,"Pequenas, renda média-baixa, volume intermediário"
+1506195,Rurópolis,PA,N,37042,0,"Pequenas, baixa renda, baixo volume"
+1506203,Salinópolis,PA,N,49140,3,"Pequenas, renda média-baixa, volume intermediário"
+1506302,Salvaterra,PA,N,25925,3,"Pequenas, renda média-baixa, volume intermediário"
+1506351,Santa Bárbara do Pará,PA,N,22764,3,"Pequenas, renda média-baixa, volume intermediário"
+1506500,Santa Izabel do Pará,PA,N,80039,3,"Pequenas, renda média-baixa, volume intermediário"
+1506559,Santa Luzia do Pará,PA,N,21370,3,"Pequenas, renda média-baixa, volume intermediário"
+1506609,Santa Maria do Pará,PA,N,25930,1,"Pequenas, renda alta, volume médio"
+1506708,Santana do Araguaia,PA,N,29273,1,"Pequenas, renda alta, volume médio"
+1506807,Santarém,PA,N,364298,2,Grandes cidades
+1507003,Santo Antônio do Tauá,PA,N,29330,3,"Pequenas, renda média-baixa, volume intermediário"
+1507151,São Domingos do Araguaia,PA,N,21475,0,"Pequenas, baixa renda, baixo volume"
+1507201,São Domingos do Capim,PA,N,32655,3,"Pequenas, renda média-baixa, volume intermediário"
+1507300,São Félix do Xingu,PA,N,63393,0,"Pequenas, baixa renda, baixo volume"
+1507458,São Geraldo do Araguaia,PA,N,24882,0,"Pequenas, baixa renda, baixo volume"
+1507474,São João de Pirabas,PA,N,21505,0,"Pequenas, baixa renda, baixo volume"
+1507607,São Miguel do Guamá,PA,N,56135,3,"Pequenas, renda média-baixa, volume intermediário"
+1507706,São Sebastião da Boa Vista,PA,N,27853,3,"Pequenas, renda média-baixa, volume intermediário"
+1507805,Senador José Porfírio,PA,N,25517,0,"Pequenas, baixa renda, baixo volume"
+1507904,Soure,PA,N,25409,3,"Pequenas, renda média-baixa, volume intermediário"
+1507953,Tailândia,PA,N,75062,0,"Pequenas, baixa renda, baixo volume"
+1508001,Tomé-Açu,PA,N,73762,3,"Pequenas, renda média-baixa, volume intermediário"
+1508035,Tracuateua,PA,N,30612,3,"Pequenas, renda média-baixa, volume intermediário"
+1508084,Tucumã,PA,N,43270,0,"Pequenas, baixa renda, baixo volume"
+1508100,Tucuruí,PA,N,96004,1,"Pequenas, renda alta, volume médio"
+1508126,Ulianópolis,PA,N,39153,3,"Pequenas, renda média-baixa, volume intermediário"
+1508159,Uruará,PA,N,45984,0,"Pequenas, baixa renda, baixo volume"
+1508209,Vigia,PA,N,54309,3,"Pequenas, renda média-baixa, volume intermediário"
+1508308,Viseu,PA,N,62398,0,"Pequenas, baixa renda, baixo volume"
+1508407,Xinguara,PA,N,58508,1,"Pequenas, renda alta, volume médio"
+1600279,Laranjal do Jari,AP,N,37781,3,"Pequenas, renda média-baixa, volume intermediário"
+1600303,Macapá,AP,N,491987,2,Grandes cidades
+1600402,Mazagão,AP,N,23958,3,"Pequenas, renda média-baixa, volume intermediário"
+1600501,Oiapoque,AP,N,31071,3,"Pequenas, renda média-baixa, volume intermediário"
+1600600,Santana,AP,N,119224,2,Grandes cidades
+1702109,Araguaína,TO,N,184495,2,Grandes cidades
+1702208,Araguatins,TO,N,33364,3,"Pequenas, renda média-baixa, volume intermediário"
+1705508,Colinas do Tocantins,TO,N,36451,3,"Pequenas, renda média-baixa, volume intermediário"
+1709302,Guaraí,TO,N,25975,1,"Pequenas, renda alta, volume médio"
+1709500,Gurupi,TO,N,90818,1,"Pequenas, renda alta, volume médio"
+1716109,Paraíso do Tocantins,TO,N,56223,1,"Pequenas, renda alta, volume médio"
+1718204,Porto Nacional,TO,N,70507,1,"Pequenas, renda alta, volume médio"
+1721000,Palmas,TO,N,333154,2,Grandes cidades
+1721208,Tocantinópolis,TO,N,23246,3,"Pequenas, renda média-baixa, volume intermediário"
+2100055,Açailândia,MA,NE,110703,1,"Pequenas, renda alta, volume médio"
+2100303,Aldeias Altas,MA,NE,23772,3,"Pequenas, renda média-baixa, volume intermediário"
+2100436,Alto Alegre do Maranhão,MA,NE,24515,0,"Pequenas, baixa renda, baixo volume"
+2100477,Alto Alegre do Pindaré,MA,NE,26241,0,"Pequenas, baixa renda, baixo volume"
+2100600,Amarante do Maranhão,MA,NE,38337,0,"Pequenas, baixa renda, baixo volume"
+2100709,Anajatuba,MA,NE,26275,0,"Pequenas, baixa renda, baixo volume"
+2100907,Araioses,MA,NE,40190,0,"Pequenas, baixa renda, baixo volume"
+2100956,Arame,MA,NE,27782,3,"Pequenas, renda média-baixa, volume intermediário"
+2101004,Arari,MA,NE,30585,3,"Pequenas, renda média-baixa, volume intermediário"
+2101202,Bacabal,MA,NE,107874,3,"Pequenas, renda média-baixa, volume intermediário"
+2101400,Balsas,MA,NE,106332,1,"Pequenas, renda alta, volume médio"
+2101608,Barra do Corda,MA,NE,87830,0,"Pequenas, baixa renda, baixo volume"
+2101707,Barreirinhas,MA,NE,68439,3,"Pequenas, renda média-baixa, volume intermediário"
+2102002,Bom Jardim,MA,NE,33850,3,"Pequenas, renda média-baixa, volume intermediário"
+2102036,Bom Jesus das Selvas,MA,NE,29620,3,"Pequenas, renda média-baixa, volume intermediário"
+2102101,Brejo,MA,NE,35382,0,"Pequenas, baixa renda, baixo volume"
+2102200,Buriti,MA,NE,30925,0,"Pequenas, baixa renda, baixo volume"
+2102309,Buriti Bravo,MA,NE,22937,0,"Pequenas, baixa renda, baixo volume"
+2102325,Buriticupu,MA,NE,56590,0,"Pequenas, baixa renda, baixo volume"
+2102606,Cândido Mendes,MA,NE,20464,0,"Pequenas, baixa renda, baixo volume"
+2102705,Cantanhede,MA,NE,25131,0,"Pequenas, baixa renda, baixo volume"
+2102804,Carolina,MA,NE,24630,0,"Pequenas, baixa renda, baixo volume"
+2102903,Carutapera,MA,NE,24950,0,"Pequenas, baixa renda, baixo volume"
+2103000,Caxias,MA,NE,163650,3,"Pequenas, renda média-baixa, volume intermediário"
+2103208,Chapadinha,MA,NE,84564,0,"Pequenas, baixa renda, baixo volume"
+2103307,Codó,MA,NE,118272,3,"Pequenas, renda média-baixa, volume intermediário"
+2103406,Coelho Neto,MA,NE,42774,0,"Pequenas, baixa renda, baixo volume"
+2103505,Colinas,MA,NE,41826,0,"Pequenas, baixa renda, baixo volume"
+2103604,Coroatá,MA,NE,61324,0,"Pequenas, baixa renda, baixo volume"
+2103703,Cururupu,MA,NE,32598,0,"Pequenas, baixa renda, baixo volume"
+2103802,Dom Pedro,MA,NE,23607,0,"Pequenas, baixa renda, baixo volume"
+2104057,Estreito,MA,NE,34293,1,"Pequenas, renda alta, volume médio"
+2104677,Governador Nunes Freire,MA,NE,23493,0,"Pequenas, baixa renda, baixo volume"
+2104800,Grajaú,MA,NE,75281,3,"Pequenas, renda média-baixa, volume intermediário"
+2105005,Humberto de Campos,MA,NE,26552,0,"Pequenas, baixa renda, baixo volume"
+2105104,Icatu,MA,NE,25332,3,"Pequenas, renda média-baixa, volume intermediário"
+2105302,Imperatriz,MA,NE,286383,2,Grandes cidades
+2105401,Itapecuru Mirim,MA,NE,62260,3,"Pequenas, renda média-baixa, volume intermediário"
+2105427,Itinga do Maranhão,MA,NE,22863,3,"Pequenas, renda média-baixa, volume intermediário"
+2105500,João Lisboa,MA,NE,25331,3,"Pequenas, renda média-baixa, volume intermediário"
+2105708,Lago da Pedra,MA,NE,45857,0,"Pequenas, baixa renda, baixo volume"
+2106326,Maracaçumé,MA,NE,21768,0,"Pequenas, baixa renda, baixo volume"
+2106508,Matinha,MA,NE,22549,3,"Pequenas, renda média-baixa, volume intermediário"
+2106607,Matões,MA,NE,33350,0,"Pequenas, baixa renda, baixo volume"
+2106706,Mirador,MA,NE,21552,0,"Pequenas, baixa renda, baixo volume"
+2106755,Miranda do Norte,MA,NE,24371,3,"Pequenas, renda média-baixa, volume intermediário"
+2106904,Monção,MA,NE,28526,0,"Pequenas, baixa renda, baixo volume"
+2107506,Paço do Lumiar,MA,NE,153903,3,"Pequenas, renda média-baixa, volume intermediário"
+2107605,Palmeirândia,MA,NE,21702,0,"Pequenas, baixa renda, baixo volume"
+2107803,Parnarama,MA,NE,32212,0,"Pequenas, baixa renda, baixo volume"
+2108108,Paulo Ramos,MA,NE,20803,0,"Pequenas, baixa renda, baixo volume"
+2108207,Pedreiras,MA,NE,38239,0,"Pequenas, baixa renda, baixo volume"
+2108256,Pedro do Rosário,MA,NE,24989,0,"Pequenas, baixa renda, baixo volume"
+2108306,Penalva,MA,NE,33463,3,"Pequenas, renda média-baixa, volume intermediário"
+2108454,Peritoró,MA,NE,20896,0,"Pequenas, baixa renda, baixo volume"
+2108504,Pindaré-Mirim,MA,NE,32560,3,"Pequenas, renda média-baixa, volume intermediário"
+2108603,Pinheiro,MA,NE,88241,0,"Pequenas, baixa renda, baixo volume"
+2108702,Pio XII,MA,NE,22378,0,"Pequenas, baixa renda, baixo volume"
+2109007,Porto Franco,MA,NE,24618,1,"Pequenas, renda alta, volume médio"
+2109106,Presidente Dutra,MA,NE,46631,0,"Pequenas, baixa renda, baixo volume"
+2109452,Raposa,MA,NE,32246,3,"Pequenas, renda média-baixa, volume intermediário"
+2109502,Riachão,MA,NE,22776,0,"Pequenas, baixa renda, baixo volume"
+2109601,Rosário,MA,NE,39759,0,"Pequenas, baixa renda, baixo volume"
+2109809,Santa Helena,MA,NE,43278,3,"Pequenas, renda média-baixa, volume intermediário"
+2109908,Santa Inês,MA,NE,88320,3,"Pequenas, renda média-baixa, volume intermediário"
+2110005,Santa Luzia,MA,NE,58667,0,"Pequenas, baixa renda, baixo volume"
+2110039,Santa Luzia do Paruá,MA,NE,24907,0,"Pequenas, baixa renda, baixo volume"
+2110104,Santa Quitéria do Maranhão,MA,NE,24501,0,"Pequenas, baixa renda, baixo volume"
+2110203,Santa Rita,MA,NE,38625,0,"Pequenas, baixa renda, baixo volume"
+2110500,São Bento,MA,NE,48280,0,"Pequenas, baixa renda, baixo volume"
+2110609,São Bernardo,MA,NE,27930,0,"Pequenas, baixa renda, baixo volume"
+2110708,São Domingos do Maranhão,MA,NE,35269,0,"Pequenas, baixa renda, baixo volume"
+2111102,São João dos Patos,MA,NE,25926,3,"Pequenas, renda média-baixa, volume intermediário"
+2111201,São José de Ribamar,MA,NE,260695,2,Grandes cidades
+2111300,São Luís,MA,NE,1090229,2,Grandes cidades
+2111508,São Mateus do Maranhão,MA,NE,40191,3,"Pequenas, renda média-baixa, volume intermediário"
+2112100,Timbiras,MA,NE,27314,0,"Pequenas, baixa renda, baixo volume"
+2112209,Timon,MA,NE,183123,3,"Pequenas, renda média-baixa, volume intermediário"
+2112233,Trizidela do Vale,MA,NE,23137,0,"Pequenas, baixa renda, baixo volume"
+2112308,Tuntum,MA,NE,37331,0,"Pequenas, baixa renda, baixo volume"
+2112407,Turiaçu,MA,NE,39070,0,"Pequenas, baixa renda, baixo volume"
+2112456,Turilândia,MA,NE,33383,3,"Pequenas, renda média-baixa, volume intermediário"
+2112506,Tutóia,MA,NE,55107,0,"Pequenas, baixa renda, baixo volume"
+2112605,Urbano Santos,MA,NE,34216,3,"Pequenas, renda média-baixa, volume intermediário"
+2112704,Vargem Grande,MA,NE,44359,0,"Pequenas, baixa renda, baixo volume"
+2112803,Viana,MA,NE,53229,0,"Pequenas, baixa renda, baixo volume"
+2112902,Vitória do Mearim,MA,NE,31866,3,"Pequenas, renda média-baixa, volume intermediário"
+2113009,Vitorino Freire,MA,NE,31933,0,"Pequenas, baixa renda, baixo volume"
+2114007,Zé Doca,MA,NE,41704,0,"Pequenas, baixa renda, baixo volume"
+2200400,Altos,PI,NE,50509,0,"Pequenas, baixa renda, baixo volume"
+2201200,Barras,PI,NE,49856,0,"Pequenas, baixa renda, baixo volume"
+2201507,Batalha,PI,NE,27161,0,"Pequenas, baixa renda, baixo volume"
+2201903,Bom Jesus,PI,NE,30965,1,"Pequenas, renda alta, volume médio"
+2202000,Buriti dos Lopes,PI,NE,20161,0,"Pequenas, baixa renda, baixo volume"
+2202208,Campo Maior,PI,NE,47160,3,"Pequenas, renda média-baixa, volume intermediário"
+2202703,Cocal,PI,NE,29386,0,"Pequenas, baixa renda, baixo volume"
+2202901,Corrente,PI,NE,28477,3,"Pequenas, renda média-baixa, volume intermediário"
+2203701,Esperantina,PI,NE,42873,0,"Pequenas, baixa renda, baixo volume"
+2203909,Floriano,PI,NE,64614,3,"Pequenas, renda média-baixa, volume intermediário"
+2205508,José de Freitas,PI,NE,44959,0,"Pequenas, baixa renda, baixo volume"
+2205706,Luís Correia,PI,NE,32015,0,"Pequenas, baixa renda, baixo volume"
+2205805,Luzilândia,PI,NE,26189,0,"Pequenas, baixa renda, baixo volume"
+2206209,Miguel Alves,PI,NE,33077,0,"Pequenas, baixa renda, baixo volume"
+2207009,Oeiras,PI,NE,39275,0,"Pequenas, baixa renda, baixo volume"
+2207702,Parnaíba,PI,NE,171342,3,"Pequenas, renda média-baixa, volume intermediário"
+2207801,Paulistana,PI,NE,21698,0,"Pequenas, baixa renda, baixo volume"
+2207900,Pedro II,PI,NE,38978,3,"Pequenas, renda média-baixa, volume intermediário"
+2208007,Picos,PI,NE,87129,0,"Pequenas, baixa renda, baixo volume"
+2208304,Piracuruca,PI,NE,29801,0,"Pequenas, baixa renda, baixo volume"
+2208403,Piripiri,PI,NE,68076,0,"Pequenas, baixa renda, baixo volume"
+2210003,São João do Piauí,PI,NE,22231,0,"Pequenas, baixa renda, baixo volume"
+2210607,São Raimundo Nonato,PI,NE,41461,0,"Pequenas, baixa renda, baixo volume"
+2211001,Teresina,PI,NE,908012,2,Grandes cidades
+2211100,União,PI,NE,48067,0,"Pequenas, baixa renda, baixo volume"
+2211209,Uruçuí,PI,NE,27031,1,"Pequenas, renda alta, volume médio"
+2211308,Valença do Piauí,PI,NE,23121,0,"Pequenas, baixa renda, baixo volume"
+2300200,Acaraú,CE,NE,69848,3,"Pequenas, renda média-baixa, volume intermediário"
+2300309,Acopiara,CE,NE,45673,0,"Pequenas, baixa renda, baixo volume"
+2300754,Amontada,CE,NE,44814,0,"Pequenas, baixa renda, baixo volume"
+2301000,Aquiraz,CE,NE,85865,1,"Pequenas, renda alta, volume médio"
+2301109,Aracati,CE,NE,79636,3,"Pequenas, renda média-baixa, volume intermediário"
+2301208,Aracoiaba,CE,NE,26806,3,"Pequenas, renda média-baixa, volume intermediário"
+2301307,Araripe,CE,NE,20166,0,"Pequenas, baixa renda, baixo volume"
+2301604,Assaré,CE,NE,22180,0,"Pequenas, baixa renda, baixo volume"
+2301703,Aurora,CE,NE,24223,0,"Pequenas, baixa renda, baixo volume"
+2301901,Barbalha,CE,NE,82602,3,"Pequenas, renda média-baixa, volume intermediário"
+2301950,Barreira,CE,NE,23591,0,"Pequenas, baixa renda, baixo volume"
+2302107,Baturité,CE,NE,37308,3,"Pequenas, renda média-baixa, volume intermediário"
+2302206,Beberibe,CE,NE,56272,0,"Pequenas, baixa renda, baixo volume"
+2302305,Bela Cruz,CE,NE,34776,3,"Pequenas, renda média-baixa, volume intermediário"
+2302404,Boa Viagem,CE,NE,52100,3,"Pequenas, renda média-baixa, volume intermediário"
+2302503,Brejo Santo,CE,NE,54585,3,"Pequenas, renda média-baixa, volume intermediário"
+2302602,Camocim,CE,NE,65459,3,"Pequenas, renda média-baixa, volume intermediário"
+2302701,Campos Sales,CE,NE,26017,0,"Pequenas, baixa renda, baixo volume"
+2302800,Canindé,CE,NE,77536,0,"Pequenas, baixa renda, baixo volume"
+2303204,Caririaçu,CE,NE,27579,0,"Pequenas, baixa renda, baixo volume"
+2303501,Cascavel,CE,NE,77340,3,"Pequenas, renda média-baixa, volume intermediário"
+2303709,Caucaia,CE,NE,380944,2,Grandes cidades
+2303808,Cedro,CE,NE,22455,0,"Pequenas, baixa renda, baixo volume"
+2303956,Chorozinho,CE,NE,20850,3,"Pequenas, renda média-baixa, volume intermediário"
+2304004,Coreaú,CE,NE,21396,0,"Pequenas, baixa renda, baixo volume"
+2304103,Crateús,CE,NE,80435,0,"Pequenas, baixa renda, baixo volume"
+2304202,Crato,CE,NE,139781,0,"Pequenas, baixa renda, baixo volume"
+2304251,Cruz,CE,NE,32706,0,"Pequenas, baixa renda, baixo volume"
+2304285,Eusébio,CE,NE,83641,1,"Pequenas, renda alta, volume médio"
+2304350,Forquilha,CE,NE,25460,3,"Pequenas, renda média-baixa, volume intermediário"
+2304400,Fortaleza,CE,NE,2582360,2,Grandes cidades
+2304707,Granja,CE,NE,55975,0,"Pequenas, baixa renda, baixo volume"
+2304954,Guaiúba,CE,NE,25227,0,"Pequenas, baixa renda, baixo volume"
+2305001,Guaraciaba do Norte,CE,NE,44823,0,"Pequenas, baixa renda, baixo volume"
+2305233,Horizonte,CE,NE,82325,3,"Pequenas, renda média-baixa, volume intermediário"
+2305308,Ibiapina,CE,NE,24727,0,"Pequenas, baixa renda, baixo volume"
+2305357,Icapuí,CE,NE,22747,0,"Pequenas, baixa renda, baixo volume"
+2305407,Icó,CE,NE,64691,0,"Pequenas, baixa renda, baixo volume"
+2305506,Iguatu,CE,NE,102907,0,"Pequenas, baixa renda, baixo volume"
+2305605,Independência,CE,NE,24400,0,"Pequenas, baixa renda, baixo volume"
+2305803,Ipu,CE,NE,43193,0,"Pequenas, baixa renda, baixo volume"
+2305902,Ipueiras,CE,NE,38289,0,"Pequenas, baixa renda, baixo volume"
+2306108,Irauçuba,CE,NE,24977,3,"Pequenas, renda média-baixa, volume intermediário"
+2306256,Itaitinga,CE,NE,74250,3,"Pequenas, renda média-baixa, volume intermediário"
+2306306,Itapajé,CE,NE,49061,3,"Pequenas, renda média-baixa, volume intermediário"
+2306405,Itapipoca,CE,NE,137795,3,"Pequenas, renda média-baixa, volume intermediário"
+2306553,Itarema,CE,NE,46219,0,"Pequenas, baixa renda, baixo volume"
+2306603,Itatira,CE,NE,21230,0,"Pequenas, baixa renda, baixo volume"
+2306900,Jaguaribe,CE,NE,35161,0,"Pequenas, baixa renda, baixo volume"
+2307007,Jaguaruana,CE,NE,33159,3,"Pequenas, renda média-baixa, volume intermediário"
+2307106,Jardim,CE,NE,28891,0,"Pequenas, baixa renda, baixo volume"
+2307254,Jijoca de Jericoacoara,CE,NE,28707,3,"Pequenas, renda média-baixa, volume intermediário"
+2307304,Juazeiro do Norte,CE,NE,307928,2,Grandes cidades
+2307403,Jucás,CE,NE,24655,0,"Pequenas, baixa renda, baixo volume"
+2307502,Lavras da Mangabeira,CE,NE,32201,0,"Pequenas, baixa renda, baixo volume"
+2307601,Limoeiro do Norte,CE,NE,62945,0,"Pequenas, baixa renda, baixo volume"
+2307650,Maracanaú,CE,NE,253442,2,Grandes cidades
+2307700,Maranguape,CE,NE,108323,3,"Pequenas, renda média-baixa, volume intermediário"
+2307809,Marco,CE,NE,27283,0,"Pequenas, baixa renda, baixo volume"
+2308005,Massapê,CE,NE,40037,0,"Pequenas, baixa renda, baixo volume"
+2308104,Mauriti,CE,NE,47592,0,"Pequenas, baixa renda, baixo volume"
+2308302,Milagres,CE,NE,26779,0,"Pequenas, baixa renda, baixo volume"
+2308401,Missão Velha,CE,NE,39215,0,"Pequenas, baixa renda, baixo volume"
+2308500,Mombaça,CE,NE,38264,0,"Pequenas, baixa renda, baixo volume"
+2308708,Morada Nova,CE,NE,65453,3,"Pequenas, renda média-baixa, volume intermediário"
+2308906,Morrinhos,CE,NE,23880,0,"Pequenas, baixa renda, baixo volume"
+2309300,Nova Russas,CE,NE,32089,0,"Pequenas, baixa renda, baixo volume"
+2309409,Novo Oriente,CE,NE,29148,0,"Pequenas, baixa renda, baixo volume"
+2309458,Ocara,CE,NE,25322,0,"Pequenas, baixa renda, baixo volume"
+2309607,Pacajus,CE,NE,76051,3,"Pequenas, renda média-baixa, volume intermediário"
+2309706,Pacatuba,CE,NE,87219,3,"Pequenas, renda média-baixa, volume intermediário"
+2310209,Paracuru,CE,NE,42317,3,"Pequenas, renda média-baixa, volume intermediário"
+2310258,Paraipaba,CE,NE,34266,3,"Pequenas, renda média-baixa, volume intermediário"
+2310308,Parambu,CE,NE,32916,0,"Pequenas, baixa renda, baixo volume"
+2310506,Pedra Branca,CE,NE,42198,0,"Pequenas, baixa renda, baixo volume"
+2310704,Pentecoste,CE,NE,40081,3,"Pequenas, renda média-baixa, volume intermediário"
+2310852,Pindoretama,CE,NE,25214,3,"Pequenas, renda média-baixa, volume intermediário"
+2311264,Quiterianópolis,CE,NE,20580,0,"Pequenas, baixa renda, baixo volume"
+2311306,Quixadá,CE,NE,89190,3,"Pequenas, renda média-baixa, volume intermediário"
+2311405,Quixeramobim,CE,NE,87030,3,"Pequenas, renda média-baixa, volume intermediário"
+2311504,Quixeré,CE,NE,21707,0,"Pequenas, baixa renda, baixo volume"
+2311603,Redenção,CE,NE,28405,3,"Pequenas, renda média-baixa, volume intermediário"
+2311801,Russas,CE,NE,75073,3,"Pequenas, renda média-baixa, volume intermediário"
+2312007,Santana do Acaraú,CE,NE,32218,3,"Pequenas, renda média-baixa, volume intermediário"
+2312205,Santa Quitéria,CE,NE,41496,0,"Pequenas, baixa renda, baixo volume"
+2312304,São Benedito,CE,NE,50274,0,"Pequenas, baixa renda, baixo volume"
+2312403,São Gonçalo do Amarante,CE,NE,58848,1,"Pequenas, renda alta, volume médio"
+2312700,Senador Pompeu,CE,NE,25076,3,"Pequenas, renda média-baixa, volume intermediário"
+2312908,Sobral,CE,NE,217690,2,Grandes cidades
+2313104,Tabuleiro do Norte,CE,NE,32196,0,"Pequenas, baixa renda, baixo volume"
+2313203,Tamboril,CE,NE,25314,0,"Pequenas, baixa renda, baixo volume"
+2313302,Tauá,CE,NE,65035,0,"Pequenas, baixa renda, baixo volume"
+2313401,Tianguá,CE,NE,87757,0,"Pequenas, baixa renda, baixo volume"
+2313500,Trairi,CE,NE,62466,3,"Pequenas, renda média-baixa, volume intermediário"
+2313609,Ubajara,CE,NE,34531,3,"Pequenas, renda média-baixa, volume intermediário"
+2313807,Uruburetama,CE,NE,22460,0,"Pequenas, baixa renda, baixo volume"
+2314003,Várzea Alegre,CE,NE,40980,3,"Pequenas, renda média-baixa, volume intermediário"
+2314102,Viçosa do Ceará,CE,NE,63316,0,"Pequenas, baixa renda, baixo volume"
+2401008,Apodi,RN,NE,37574,3,"Pequenas, renda média-baixa, volume intermediário"
+2401107,Areia Branca,RN,NE,24573,3,"Pequenas, renda média-baixa, volume intermediário"
+2401453,Baraúna,RN,NE,28552,0,"Pequenas, baixa renda, baixo volume"
+2402006,Caicó,RN,NE,63338,3,"Pequenas, renda média-baixa, volume intermediário"
+2402204,Canguaretama,RN,NE,30773,3,"Pequenas, renda média-baixa, volume intermediário"
+2402303,Caraúbas,RN,NE,20202,0,"Pequenas, baixa renda, baixo volume"
+2402600,Ceará-Mirim,RN,NE,83662,3,"Pequenas, renda média-baixa, volume intermediário"
+2403103,Currais Novos,RN,NE,42915,3,"Pequenas, renda média-baixa, volume intermediário"
+2403251,Parnamirim,RN,NE,273952,2,Grandes cidades
+2403608,Extremoz,RN,NE,70452,3,"Pequenas, renda média-baixa, volume intermediário"
+2404200,Goianinha,RN,NE,28616,3,"Pequenas, renda média-baixa, volume intermediário"
+2405801,João Câmara,RN,NE,34925,1,"Pequenas, renda alta, volume médio"
+2407104,Macaíba,RN,NE,87634,3,"Pequenas, renda média-baixa, volume intermediário"
+2407203,Macau,RN,NE,28318,1,"Pequenas, renda alta, volume médio"
+2407807,Monte Alegre,RN,NE,24055,0,"Pequenas, baixa renda, baixo volume"
+2408003,Mossoró,RN,NE,279100,2,Grandes cidades
+2408102,Natal,RN,NE,783196,2,Grandes cidades
+2408201,Nísia Floresta,RN,NE,34674,3,"Pequenas, renda média-baixa, volume intermediário"
+2408300,Nova Cruz,RN,NE,35514,0,"Pequenas, baixa renda, baixo volume"
+2408904,Parelhas,RN,NE,22300,3,"Pequenas, renda média-baixa, volume intermediário"
+2409407,Pau dos Ferros,RN,NE,32259,0,"Pequenas, baixa renda, baixo volume"
+2411205,Santa Cruz,RN,NE,39198,3,"Pequenas, renda média-baixa, volume intermediário"
+2411502,Santo Antônio,RN,NE,22807,3,"Pequenas, renda média-baixa, volume intermediário"
+2412005,São Gonçalo do Amarante,RN,NE,125691,3,"Pequenas, renda média-baixa, volume intermediário"
+2412203,São José de Mipibu,RN,NE,50386,1,"Pequenas, renda alta, volume médio"
+2412500,São Miguel,RN,NE,24509,0,"Pequenas, baixa renda, baixo volume"
+2414407,Touros,RN,NE,34412,3,"Pequenas, renda média-baixa, volume intermediário"
+2500304,Alagoa Grande,PB,NE,26544,3,"Pequenas, renda média-baixa, volume intermediário"
+2500403,Alagoa Nova,PB,NE,21916,3,"Pequenas, renda média-baixa, volume intermediário"
+2500601,Alhandra,PB,NE,23318,1,"Pequenas, renda alta, volume médio"
+2501104,Areia,PB,NE,22983,3,"Pequenas, renda média-baixa, volume intermediário"
+2501500,Bananeiras,PB,NE,24271,3,"Pequenas, renda média-baixa, volume intermediário"
+2501807,Bayeux,PB,NE,83351,3,"Pequenas, renda média-baixa, volume intermediário"
+2503001,Caaporã,PB,NE,22014,3,"Pequenas, renda média-baixa, volume intermediário"
+2503209,Cabedelo,PB,NE,71364,2,Grandes cidades
+2503704,Cajazeiras,PB,NE,66976,1,"Pequenas, renda alta, volume médio"
+2504009,Campina Grande,PB,NE,446720,2,Grandes cidades
+2504306,Catolé do Rocha,PB,NE,32449,3,"Pequenas, renda média-baixa, volume intermediário"
+2504603,Conde,PB,NE,30446,1,"Pequenas, renda alta, volume médio"
+2505105,Cuité,PB,NE,20210,0,"Pequenas, baixa renda, baixo volume"
+2506004,Esperança,PB,NE,32671,3,"Pequenas, renda média-baixa, volume intermediário"
+2506301,Guarabira,PB,NE,60265,3,"Pequenas, renda média-baixa, volume intermediário"
+2506905,Itabaiana,PB,NE,23498,3,"Pequenas, renda média-baixa, volume intermediário"
+2507002,Itaporanga,PB,NE,24842,0,"Pequenas, baixa renda, baixo volume"
+2507507,João Pessoa,PB,NE,906093,2,Grandes cidades
+2508307,Lagoa Seca,PB,NE,29356,3,"Pequenas, renda média-baixa, volume intermediário"
+2508901,Mamanguape,PB,NE,47200,1,"Pequenas, renda alta, volume médio"
+2509107,Mari,PB,NE,22212,3,"Pequenas, renda média-baixa, volume intermediário"
+2509701,Monteiro,PB,NE,34023,3,"Pequenas, renda média-baixa, volume intermediário"
+2510808,Patos,PB,NE,108416,3,"Pequenas, renda média-baixa, volume intermediário"
+2511202,Pedras de Fogo,PB,NE,31549,3,"Pequenas, renda média-baixa, volume intermediário"
+2512101,Pombal,PB,NE,33933,3,"Pequenas, renda média-baixa, volume intermediário"
+2512309,Princesa Isabel,PB,NE,21688,0,"Pequenas, baixa renda, baixo volume"
+2512507,Queimadas,PB,NE,51156,3,"Pequenas, renda média-baixa, volume intermediário"
+2512903,Rio Tinto,PB,NE,25600,3,"Pequenas, renda média-baixa, volume intermediário"
+2513703,Santa Rita,PB,NE,162488,2,Grandes cidades
+2513901,São Bento,PB,NE,33982,0,"Pequenas, baixa renda, baixo volume"
+2515302,Sapé,PB,NE,53598,3,"Pequenas, renda média-baixa, volume intermediário"
+2516003,Solânea,PB,NE,27748,0,"Pequenas, baixa renda, baixo volume"
+2516201,Sousa,PB,NE,70247,3,"Pequenas, renda média-baixa, volume intermediário"
+2600054,Abreu e Lima,PE,NE,104527,3,"Pequenas, renda média-baixa, volume intermediário"
+2600104,Afogados da Ingazeira,PE,NE,42915,3,"Pequenas, renda média-baixa, volume intermediário"
+2600302,Agrestina,PE,NE,24740,3,"Pequenas, renda média-baixa, volume intermediário"
+2600401,Água Preta,PE,NE,26760,3,"Pequenas, renda média-baixa, volume intermediário"
+2600500,Águas Belas,PE,NE,43922,0,"Pequenas, baixa renda, baixo volume"
+2600708,Aliança,PE,NE,37328,3,"Pequenas, renda média-baixa, volume intermediário"
+2600807,Altinho,PE,NE,21087,3,"Pequenas, renda média-baixa, volume intermediário"
+2601052,Araçoiaba,PE,NE,20052,3,"Pequenas, renda média-baixa, volume intermediário"
+2601102,Araripina,PE,NE,90873,0,"Pequenas, baixa renda, baixo volume"
+2601201,Arcoverde,PE,NE,82933,3,"Pequenas, renda média-baixa, volume intermediário"
+2601409,Barreiros,PE,NE,42108,3,"Pequenas, renda média-baixa, volume intermediário"
+2601706,Belo Jardim,PE,NE,84389,2,Grandes cidades
+2601904,Bezerros,PE,NE,65190,3,"Pequenas, renda média-baixa, volume intermediário"
+2602001,Bodocó,PE,NE,36161,0,"Pequenas, baixa renda, baixo volume"
+2602100,Bom Conselho,PE,NE,46212,0,"Pequenas, baixa renda, baixo volume"
+2602209,Bom Jardim,PE,NE,39300,0,"Pequenas, baixa renda, baixo volume"
+2602308,Bonito,PE,NE,39258,3,"Pequenas, renda média-baixa, volume intermediário"
+2602605,Brejo da Madre de Deus,PE,NE,51492,3,"Pequenas, renda média-baixa, volume intermediário"
+2602803,Buíque,PE,NE,53545,3,"Pequenas, renda média-baixa, volume intermediário"
+2602902,Cabo de Santo Agostinho,PE,NE,219044,2,Grandes cidades
+2603009,Cabrobó,PE,NE,31776,0,"Pequenas, baixa renda, baixo volume"
+2603108,Cachoeirinha,PE,NE,20729,3,"Pequenas, renda média-baixa, volume intermediário"
+2603207,Caetés,PE,NE,30692,3,"Pequenas, renda média-baixa, volume intermediário"
+2603454,Camaragibe,PE,NE,156425,2,Grandes cidades
+2603702,Canhotinho,PE,NE,25114,3,"Pequenas, renda média-baixa, volume intermediário"
+2604007,Carpina,PE,NE,83727,3,"Pequenas, renda média-baixa, volume intermediário"
+2604106,Caruaru,PE,NE,408281,2,Grandes cidades
+2604205,Catende,PE,NE,32909,3,"Pequenas, renda média-baixa, volume intermediário"
+2604502,Chã Grande,PE,NE,21289,3,"Pequenas, renda média-baixa, volume intermediário"
+2604601,Condado,PE,NE,25446,3,"Pequenas, renda média-baixa, volume intermediário"
+2605004,Cupira,PE,NE,24382,3,"Pequenas, renda média-baixa, volume intermediário"
+2605103,Custódia,PE,NE,39797,3,"Pequenas, renda média-baixa, volume intermediário"
+2605202,Escada,PE,NE,62102,3,"Pequenas, renda média-baixa, volume intermediário"
+2605301,Exu,PE,NE,33533,0,"Pequenas, baixa renda, baixo volume"
+2605400,Feira Nova,PE,NE,22271,3,"Pequenas, renda média-baixa, volume intermediário"
+2605608,Flores,PE,NE,20723,0,"Pequenas, baixa renda, baixo volume"
+2605707,Floresta,PE,NE,31771,3,"Pequenas, renda média-baixa, volume intermediário"
+2606002,Garanhuns,PE,NE,152484,2,Grandes cidades
+2606101,Glória do Goitá,PE,NE,30465,3,"Pequenas, renda média-baixa, volume intermediário"
+2606200,Goiana,PE,NE,85806,2,Grandes cidades
+2606408,Gravatá,PE,NE,92929,3,"Pequenas, renda média-baixa, volume intermediário"
+2606606,Ibimirim,PE,NE,28207,0,"Pequenas, baixa renda, baixo volume"
+2606804,Igarassu,PE,NE,123666,2,Grandes cidades
+2607000,Inajá,PE,NE,28008,3,"Pequenas, renda média-baixa, volume intermediário"
+2607208,Ipojuca,PE,NE,107370,2,Grandes cidades
+2607307,Ipubi,PE,NE,30828,0,"Pequenas, baixa renda, baixo volume"
+2607505,Itaíba,PE,NE,34380,3,"Pequenas, renda média-baixa, volume intermediário"
+2607604,Ilha de Itamaracá,PE,NE,25778,3,"Pequenas, renda média-baixa, volume intermediário"
+2607653,Itambé,PE,NE,36677,3,"Pequenas, renda média-baixa, volume intermediário"
+2607752,Itapissuma,PE,NE,29859,1,"Pequenas, renda alta, volume médio"
+2607901,Jaboatão dos Guararapes,PE,NE,685222,2,Grandes cidades
+2608107,João Alfredo,PE,NE,28786,3,"Pequenas, renda média-baixa, volume intermediário"
+2608750,Lagoa Grande,PE,NE,25020,0,"Pequenas, baixa renda, baixo volume"
+2608800,Lajedo,PE,NE,42120,0,"Pequenas, baixa renda, baixo volume"
+2608909,Limoeiro,PE,NE,59194,3,"Pequenas, renda média-baixa, volume intermediário"
+2609006,Macaparana,PE,NE,24658,3,"Pequenas, renda média-baixa, volume intermediário"
+2609154,Manari,PE,NE,25990,3,"Pequenas, renda média-baixa, volume intermediário"
+2609402,Moreno,PE,NE,57661,3,"Pequenas, renda média-baixa, volume intermediário"
+2609501,Nazaré da Mata,PE,NE,32205,3,"Pequenas, renda média-baixa, volume intermediário"
+2609600,Olinda,PE,NE,364087,2,Grandes cidades
+2609709,Orobó,PE,NE,22389,3,"Pequenas, renda média-baixa, volume intermediário"
+2609907,Ouricuri,PE,NE,68637,0,"Pequenas, baixa renda, baixo volume"
+2610004,Palmares,PE,NE,56346,3,"Pequenas, renda média-baixa, volume intermediário"
+2610202,Panelas,PE,NE,23234,0,"Pequenas, baixa renda, baixo volume"
+2610509,Passira,PE,NE,29767,3,"Pequenas, renda média-baixa, volume intermediário"
+2610608,Paudalho,PE,NE,60187,3,"Pequenas, renda média-baixa, volume intermediário"
+2610707,Paulista,PE,NE,367155,2,Grandes cidades
+2610806,Pedra,PE,NE,23732,3,"Pequenas, renda média-baixa, volume intermediário"
+2610905,Pesqueira,PE,NE,65549,3,"Pequenas, renda média-baixa, volume intermediário"
+2611002,Petrolândia,PE,NE,36209,1,"Pequenas, renda alta, volume médio"
+2611101,Petrolina,PE,NE,422461,2,Grandes cidades
+2611309,Pombos,PE,NE,29261,1,"Pequenas, renda alta, volume médio"
+2611606,Recife,PE,NE,1588983,2,Grandes cidades
+2611705,Riacho das Almas,PE,NE,21561,0,"Pequenas, baixa renda, baixo volume"
+2611804,Ribeirão,PE,NE,33464,3,"Pequenas, renda média-baixa, volume intermediário"
+2611903,Rio Formoso,PE,NE,20322,3,"Pequenas, renda média-baixa, volume intermediário"
+2612208,Salgueiro,PE,NE,66233,3,"Pequenas, renda média-baixa, volume intermediário"
+2612505,Santa Cruz do Capibaribe,PE,NE,105386,3,"Pequenas, renda média-baixa, volume intermediário"
+2612604,Santa Maria da Boa Vista,PE,NE,42874,3,"Pequenas, renda média-baixa, volume intermediário"
+2613008,São Bento do Una,PE,NE,51075,3,"Pequenas, renda média-baixa, volume intermediário"
+2613107,São Caitano,PE,NE,39358,0,"Pequenas, baixa renda, baixo volume"
+2613206,São João,PE,NE,25009,3,"Pequenas, renda média-baixa, volume intermediário"
+2613305,São Joaquim do Monte,PE,NE,20436,3,"Pequenas, renda média-baixa, volume intermediário"
+2613503,São José do Belmonte,PE,NE,37017,3,"Pequenas, renda média-baixa, volume intermediário"
+2613602,São José do Egito,PE,NE,32523,0,"Pequenas, baixa renda, baixo volume"
+2613701,São Lourenço da Mata,PE,NE,118719,2,Grandes cidades
+2613909,Serra Talhada,PE,NE,99436,0,"Pequenas, baixa renda, baixo volume"
+2614105,Sertânia,PE,NE,34273,0,"Pequenas, baixa renda, baixo volume"
+2614204,Sirinhaém,PE,NE,39113,3,"Pequenas, renda média-baixa, volume intermediário"
+2614501,Surubim,PE,NE,68104,0,"Pequenas, baixa renda, baixo volume"
+2614600,Tabira,PE,NE,29261,0,"Pequenas, baixa renda, baixo volume"
+2614808,Tacaratu,PE,NE,24986,0,"Pequenas, baixa renda, baixo volume"
+2614857,Tamandaré,PE,NE,24796,3,"Pequenas, renda média-baixa, volume intermediário"
+2615003,Taquaritinga do Norte,PE,NE,25523,0,"Pequenas, baixa renda, baixo volume"
+2615300,Timbaúba,PE,NE,47069,3,"Pequenas, renda média-baixa, volume intermediário"
+2615409,Toritama,PE,NE,44183,3,"Pequenas, renda média-baixa, volume intermediário"
+2615607,Trindade,PE,NE,32414,0,"Pequenas, baixa renda, baixo volume"
+2615805,Tupanatinga,PE,NE,30149,0,"Pequenas, baixa renda, baixo volume"
+2616209,Vertentes,PE,NE,23286,0,"Pequenas, baixa renda, baixo volume"
+2616308,Vicência,PE,NE,26522,3,"Pequenas, renda média-baixa, volume intermediário"
+2616407,Vitória de Santo Antão,PE,NE,142419,2,Grandes cidades
+2700300,Arapiraca,AL,NE,243998,2,Grandes cidades
+2700409,Atalaia,AL,NE,38461,1,"Pequenas, renda alta, volume médio"
+2701001,Boca da Mata,AL,NE,21465,0,"Pequenas, baixa renda, baixo volume"
+2701407,Campo Alegre,AL,NE,32499,3,"Pequenas, renda média-baixa, volume intermediário"
+2702306,Coruripe,AL,NE,51783,3,"Pequenas, renda média-baixa, volume intermediário"
+2702355,Craíbas,AL,NE,26154,3,"Pequenas, renda média-baixa, volume intermediário"
+2702405,Delmiro Gouveia,AL,NE,52858,0,"Pequenas, baixa renda, baixo volume"
+2702603,Feira Grande,AL,NE,23210,3,"Pequenas, renda média-baixa, volume intermediário"
+2702900,Girau do Ponciano,AL,NE,37338,3,"Pequenas, renda média-baixa, volume intermediário"
+2703106,Igaci,AL,NE,24442,3,"Pequenas, renda média-baixa, volume intermediário"
+2703205,Igreja Nova,AL,NE,22109,3,"Pequenas, renda média-baixa, volume intermediário"
+2704005,Junqueiro,AL,NE,24382,3,"Pequenas, renda média-baixa, volume intermediário"
+2704203,Limoeiro de Anadia,AL,NE,25179,3,"Pequenas, renda média-baixa, volume intermediário"
+2704302,Maceió,AL,NE,995134,2,Grandes cidades
+2704500,Maragogi,AL,NE,33283,3,"Pequenas, renda média-baixa, volume intermediário"
+2704708,Marechal Deodoro,AL,NE,62528,2,Grandes cidades
+2705002,Mata Grande,AL,NE,22119,0,"Pequenas, baixa renda, baixo volume"
+2705101,Matriz de Camaragibe,AL,NE,24331,3,"Pequenas, renda média-baixa, volume intermediário"
+2705507,Murici,AL,NE,25923,3,"Pequenas, renda média-baixa, volume intermediário"
+2705705,Olho d'Água das Flores,AL,NE,21137,3,"Pequenas, renda média-baixa, volume intermediário"
+2706307,Palmeira dos Índios,AL,NE,73631,0,"Pequenas, baixa renda, baixo volume"
+2706406,Pão de Açúcar,AL,NE,24291,3,"Pequenas, renda média-baixa, volume intermediário"
+2706703,Penedo,AL,NE,60183,3,"Pequenas, renda média-baixa, volume intermediário"
+2706901,Pilar,AL,NE,36534,3,"Pequenas, renda média-baixa, volume intermediário"
+2707107,Piranhas,AL,NE,23053,0,"Pequenas, baixa renda, baixo volume"
+2707305,Porto Calvo,AL,NE,24505,3,"Pequenas, renda média-baixa, volume intermediário"
+2707503,Porto Real do Colégio,AL,NE,20277,3,"Pequenas, renda média-baixa, volume intermediário"
+2707701,Rio Largo,AL,NE,97742,3,"Pequenas, renda média-baixa, volume intermediário"
+2708006,Santana do Ipanema,AL,NE,47426,3,"Pequenas, renda média-baixa, volume intermediário"
+2708303,São José da Laje,AL,NE,21175,3,"Pequenas, renda média-baixa, volume intermediário"
+2708402,São José da Tapera,AL,NE,31574,3,"Pequenas, renda média-baixa, volume intermediário"
+2708501,São Luís do Quitunde,AL,NE,31783,3,"Pequenas, renda média-baixa, volume intermediário"
+2708600,São Miguel dos Campos,AL,NE,53376,3,"Pequenas, renda média-baixa, volume intermediário"
+2708808,São Sebastião,AL,NE,32709,0,"Pequenas, baixa renda, baixo volume"
+2708907,Satuba,AL,NE,25145,3,"Pequenas, renda média-baixa, volume intermediário"
+2709152,Teotônio Vilela,AL,NE,39137,3,"Pequenas, renda média-baixa, volume intermediário"
+2709202,Traipu,AL,NE,24099,3,"Pequenas, renda média-baixa, volume intermediário"
+2709301,União dos Palmares,AL,NE,60855,3,"Pequenas, renda média-baixa, volume intermediário"
+2709400,Viçosa,AL,NE,24411,3,"Pequenas, renda média-baixa, volume intermediário"
+2800209,Aquidabã,SE,NE,20570,3,"Pequenas, renda média-baixa, volume intermediário"
+2800308,Aracaju,SE,NE,623328,2,Grandes cidades
+2800605,Barra dos Coqueiros,SE,NE,45916,2,Grandes cidades
+2800670,Boquim,SE,NE,24978,3,"Pequenas, renda média-baixa, volume intermediário"
+2801207,Canindé de São Francisco,SE,NE,33782,1,"Pequenas, renda alta, volume médio"
+2801306,Capela,SE,NE,32847,3,"Pequenas, renda média-baixa, volume intermediário"
+2801405,Carira,SE,NE,20314,3,"Pequenas, renda média-baixa, volume intermediário"
+2802106,Estância,SE,NE,67136,3,"Pequenas, renda média-baixa, volume intermediário"
+2802908,Itabaiana,SE,NE,110041,2,Grandes cidades
+2803005,Itabaianinha,SE,NE,42339,3,"Pequenas, renda média-baixa, volume intermediário"
+2803203,Itaporanga d'Ajuda,SE,NE,36272,3,"Pequenas, renda média-baixa, volume intermediário"
+2803500,Lagarto,SE,NE,106330,3,"Pequenas, renda média-baixa, volume intermediário"
+2803609,Laranjeiras,SE,NE,23932,3,"Pequenas, renda média-baixa, volume intermediário"
+2804508,Nossa Senhora da Glória,SE,NE,44088,3,"Pequenas, renda média-baixa, volume intermediário"
+2804607,Nossa Senhora das Dores,SE,NE,25600,3,"Pequenas, renda média-baixa, volume intermediário"
+2804805,Nossa Senhora do Socorro,SE,NE,205611,2,Grandes cidades
+2805406,Poço Redondo,SE,NE,29352,3,"Pequenas, renda média-baixa, volume intermediário"
+2805505,Poço Verde,SE,NE,22221,3,"Pequenas, renda média-baixa, volume intermediário"
+2805604,Porto da Folha,SE,NE,27345,3,"Pequenas, renda média-baixa, volume intermediário"
+2805703,Propriá,SE,NE,27157,3,"Pequenas, renda média-baixa, volume intermediário"
+2806206,Salgado,SE,NE,20874,3,"Pequenas, renda média-baixa, volume intermediário"
+2806701,São Cristóvão,SE,NE,111567,3,"Pequenas, renda média-baixa, volume intermediário"
+2807105,Simão Dias,SE,NE,44708,3,"Pequenas, renda média-baixa, volume intermediário"
+2807402,Tobias Barreto,SE,NE,52943,3,"Pequenas, renda média-baixa, volume intermediário"
+2807600,Umbaúba,SE,NE,24693,3,"Pequenas, renda média-baixa, volume intermediário"
+2900702,Alagoinhas,BA,NE,161682,2,Grandes cidades
+2900801,Alcobaça,BA,NE,25769,0,"Pequenas, baixa renda, baixo volume"
+2901007,Amargosa,BA,NE,38656,0,"Pequenas, baixa renda, baixo volume"
+2901106,Amélia Rodrigues,BA,NE,24814,3,"Pequenas, renda média-baixa, volume intermediário"
+2901205,Anagé,BA,NE,26772,0,"Pequenas, baixa renda, baixo volume"
+2902104,Araci,BA,NE,50282,0,"Pequenas, baixa renda, baixo volume"
+2902708,Barra,BA,NE,53745,0,"Pequenas, baixa renda, baixo volume"
+2902807,Barra da Estiva,BA,NE,27890,0,"Pequenas, baixa renda, baixo volume"
+2902906,Barra do Choça,BA,NE,38671,3,"Pequenas, renda média-baixa, volume intermediário"
+2903201,Barreiras,BA,NE,172521,2,Grandes cidades
+2903409,Belmonte,BA,NE,20490,0,"Pequenas, baixa renda, baixo volume"
+2903904,Bom Jesus da Lapa,BA,NE,68869,0,"Pequenas, baixa renda, baixo volume"
+2904605,Brumado,BA,NE,74617,0,"Pequenas, baixa renda, baixo volume"
+2904753,Buritirama,BA,NE,20230,0,"Pequenas, baixa renda, baixo volume"
+2904902,Cachoeira,BA,NE,30450,3,"Pequenas, renda média-baixa, volume intermediário"
+2905008,Caculé,BA,NE,23336,0,"Pequenas, baixa renda, baixo volume"
+2905206,Caetité,BA,NE,54852,0,"Pequenas, baixa renda, baixo volume"
+2905602,Camacan,BA,NE,22239,0,"Pequenas, baixa renda, baixo volume"
+2905701,Camaçari,BA,NE,323676,2,Grandes cidades
+2905800,Camamu,BA,NE,31621,0,"Pequenas, baixa renda, baixo volume"
+2905909,Campo Alegre de Lourdes,BA,NE,32613,0,"Pequenas, baixa renda, baixo volume"
+2906006,Campo Formoso,BA,NE,75311,0,"Pequenas, baixa renda, baixo volume"
+2906204,Canarana,BA,NE,25024,0,"Pequenas, baixa renda, baixo volume"
+2906303,Canavieiras,BA,NE,34437,3,"Pequenas, renda média-baixa, volume intermediário"
+2906501,Candeias,BA,NE,74645,1,"Pequenas, renda alta, volume médio"
+2906709,Cândido Sales,BA,NE,26472,0,"Pequenas, baixa renda, baixo volume"
+2906808,Cansanção,BA,NE,39878,0,"Pequenas, baixa renda, baixo volume"
+2906873,Capim Grosso,BA,NE,35627,0,"Pequenas, baixa renda, baixo volume"
+2906907,Caravelas,BA,NE,21719,0,"Pequenas, baixa renda, baixo volume"
+2907103,Carinhanha,BA,NE,30498,0,"Pequenas, baixa renda, baixo volume"
+2907202,Casa Nova,BA,NE,76416,3,"Pequenas, renda média-baixa, volume intermediário"
+2907301,Castro Alves,BA,NE,25468,3,"Pequenas, renda média-baixa, volume intermediário"
+2907509,Catu,BA,NE,50068,3,"Pequenas, renda média-baixa, volume intermediário"
+2907806,Cícero Dantas,BA,NE,32314,0,"Pequenas, baixa renda, baixo volume"
+2908200,Conceição da Feira,BA,NE,21556,3,"Pequenas, renda média-baixa, volume intermediário"
+2908408,Conceição do Coité,BA,NE,71860,0,"Pequenas, baixa renda, baixo volume"
+2908507,Conceição do Jacuípe,BA,NE,37816,1,"Pequenas, renda alta, volume médio"
+2908606,Conde,BA,NE,24484,3,"Pequenas, renda média-baixa, volume intermediário"
+2908903,Coração de Maria,BA,NE,28544,0,"Pequenas, baixa renda, baixo volume"
+2909307,Correntina,BA,NE,34347,1,"Pequenas, renda alta, volume médio"
+2909604,Crisópolis,BA,NE,20348,0,"Pequenas, baixa renda, baixo volume"
+2909802,Cruz das Almas,BA,NE,63437,3,"Pequenas, renda média-baixa, volume intermediário"
+2909901,Curaçá,BA,NE,36220,0,"Pequenas, baixa renda, baixo volume"
+2910057,Dias d'Ávila,BA,NE,75516,3,"Pequenas, renda média-baixa, volume intermediário"
+2910503,Entre Rios,BA,NE,39880,3,"Pequenas, renda média-baixa, volume intermediário"
+2910602,Esplanada,BA,NE,34179,3,"Pequenas, renda média-baixa, volume intermediário"
+2910701,Euclides da Cunha,BA,NE,64969,0,"Pequenas, baixa renda, baixo volume"
+2910727,Eunápolis,BA,NE,121577,2,Grandes cidades
+2910800,Feira de Santana,BA,NE,663408,2,Grandes cidades
+2911105,Formosa do Rio Preto,BA,NE,27700,1,"Pequenas, renda alta, volume médio"
+2911204,Gandu,BA,NE,34154,0,"Pequenas, baixa renda, baixo volume"
+2911600,Governador Mangabeira,BA,NE,21387,0,"Pequenas, baixa renda, baixo volume"
+2911709,Guanambi,BA,NE,93873,0,"Pequenas, baixa renda, baixo volume"
+2911907,Iaçu,BA,NE,25299,0,"Pequenas, baixa renda, baixo volume"
+2912103,Ibicaraí,BA,NE,22067,0,"Pequenas, baixa renda, baixo volume"
+2912202,Ibicoara,BA,NE,21952,0,"Pequenas, baixa renda, baixo volume"
+2912707,Ibirapitanga,BA,NE,27029,0,"Pequenas, baixa renda, baixo volume"
+2913200,Ibotirama,BA,NE,27771,3,"Pequenas, renda média-baixa, volume intermediário"
+2913507,Iguaí,BA,NE,21677,3,"Pequenas, renda média-baixa, volume intermediário"
+2913606,Ilhéus,BA,NE,189259,2,Grandes cidades
+2913705,Inhambupe,BA,NE,35384,0,"Pequenas, baixa renda, baixo volume"
+2913903,Ipiaú,BA,NE,42359,3,"Pequenas, renda média-baixa, volume intermediário"
+2914000,Ipirá,BA,NE,59183,3,"Pequenas, renda média-baixa, volume intermediário"
+2914406,Iraquara,BA,NE,24901,0,"Pequenas, baixa renda, baixo volume"
+2914505,Irará,BA,NE,29630,0,"Pequenas, baixa renda, baixo volume"
+2914604,Irecê,BA,NE,79105,0,"Pequenas, baixa renda, baixo volume"
+2914653,Itabela,BA,NE,29589,0,"Pequenas, baixa renda, baixo volume"
+2914703,Itaberaba,BA,NE,68590,0,"Pequenas, baixa renda, baixo volume"
+2914802,Itabuna,BA,NE,196041,2,Grandes cidades
+2914901,Itacaré,BA,NE,29641,3,"Pequenas, renda média-baixa, volume intermediário"
+2915601,Itamaraju,BA,NE,61947,3,"Pequenas, renda média-baixa, volume intermediário"
+2915809,Itambé,BA,NE,24912,3,"Pequenas, renda média-baixa, volume intermediário"
+2916104,Itaparica,BA,NE,20339,3,"Pequenas, renda média-baixa, volume intermediário"
+2916401,Itapetinga,BA,NE,68714,3,"Pequenas, renda média-baixa, volume intermediário"
+2916500,Itapicuru,BA,NE,33311,3,"Pequenas, renda média-baixa, volume intermediário"
+2917003,Itiúba,BA,NE,35489,0,"Pequenas, baixa renda, baixo volume"
+2917300,Ituberá,BA,NE,22022,0,"Pequenas, baixa renda, baixo volume"
+2917508,Jacobina,BA,NE,87121,3,"Pequenas, renda média-baixa, volume intermediário"
+2917607,Jaguaquara,BA,NE,47519,0,"Pequenas, baixa renda, baixo volume"
+2917706,Jaguarari,BA,NE,34609,0,"Pequenas, baixa renda, baixo volume"
+2918001,Jequié,BA,NE,169623,3,"Pequenas, renda média-baixa, volume intermediário"
+2918100,Jeremoabo,BA,NE,39573,0,"Pequenas, baixa renda, baixo volume"
+2918357,João Dourado,BA,NE,25976,0,"Pequenas, baixa renda, baixo volume"
+2918407,Juazeiro,BA,NE,257616,2,Grandes cidades
+2918803,Laje,BA,NE,21706,0,"Pequenas, baixa renda, baixo volume"
+2919157,Lapão,BA,NE,27025,0,"Pequenas, baixa renda, baixo volume"
+2919207,Lauro de Freitas,BA,NE,221023,2,Grandes cidades
+2919504,Livramento de Nossa Senhora,BA,NE,46476,0,"Pequenas, baixa renda, baixo volume"
+2919553,Luís Eduardo Magalhães,BA,NE,119947,1,"Pequenas, renda alta, volume médio"
+2919702,Macarani,BA,NE,22924,3,"Pequenas, renda média-baixa, volume intermediário"
+2919801,Macaúbas,BA,NE,43587,0,"Pequenas, baixa renda, baixo volume"
+2920502,Maracás,BA,NE,29450,0,"Pequenas, baixa renda, baixo volume"
+2920601,Maragogipe,BA,NE,36875,3,"Pequenas, renda média-baixa, volume intermediário"
+2920700,Maraú,BA,NE,25965,0,"Pequenas, baixa renda, baixo volume"
+2921005,Mata de São João,BA,NE,45073,3,"Pequenas, renda média-baixa, volume intermediário"
+2921104,Medeiros Neto,BA,NE,22524,3,"Pequenas, renda média-baixa, volume intermediário"
+2921203,Miguel Calmon,BA,NE,25213,0,"Pequenas, baixa renda, baixo volume"
+2921500,Monte Santo,BA,NE,49793,0,"Pequenas, baixa renda, baixo volume"
+2921708,Morro do Chapéu,BA,NE,35245,0,"Pequenas, baixa renda, baixo volume"
+2922003,Mucuri,BA,NE,40213,1,"Pequenas, renda alta, volume médio"
+2922300,Muritiba,BA,NE,30210,3,"Pequenas, renda média-baixa, volume intermediário"
+2922409,Mutuípe,BA,NE,20569,3,"Pequenas, renda média-baixa, volume intermediário"
+2922508,Nazaré,BA,NE,28450,3,"Pequenas, renda média-baixa, volume intermediário"
+2922904,Nova Soure,BA,NE,24828,0,"Pequenas, baixa renda, baixo volume"
+2923001,Nova Viçosa,BA,NE,41699,0,"Pequenas, baixa renda, baixo volume"
+2923100,Olindina,BA,NE,22838,0,"Pequenas, baixa renda, baixo volume"
+2923209,Oliveira dos Brejinhos,BA,NE,21315,0,"Pequenas, baixa renda, baixo volume"
+2923357,Ourolândia,BA,NE,20236,0,"Pequenas, baixa renda, baixo volume"
+2923407,Palmas de Monte Alto,BA,NE,20656,3,"Pequenas, renda média-baixa, volume intermediário"
+2923605,Paramirim,BA,NE,21104,0,"Pequenas, baixa renda, baixo volume"
+2923704,Paratinga,BA,NE,30689,0,"Pequenas, baixa renda, baixo volume"
+2923803,Paripiranga,BA,NE,27854,0,"Pequenas, baixa renda, baixo volume"
+2924009,Paulo Afonso,BA,NE,119686,2,Grandes cidades
+2924306,Piatã,BA,NE,21010,3,"Pequenas, renda média-baixa, volume intermediário"
+2924405,Pilão Arcado,BA,NE,37493,0,"Pequenas, baixa renda, baixo volume"
+2925006,Planalto,BA,NE,24018,0,"Pequenas, baixa renda, baixo volume"
+2925105,Poções,BA,NE,50893,0,"Pequenas, baixa renda, baixo volume"
+2925204,Pojuca,BA,NE,33541,1,"Pequenas, renda alta, volume médio"
+2925303,Porto Seguro,BA,NE,184087,2,Grandes cidades
+2925501,Prado,BA,NE,37733,3,"Pequenas, renda média-baixa, volume intermediário"
+2925758,Presidente Tancredo Neves,BA,NE,29622,0,"Pequenas, baixa renda, baixo volume"
+2925808,Queimadas,BA,NE,27490,0,"Pequenas, baixa renda, baixo volume"
+2925907,Quijingue,BA,NE,26431,0,"Pequenas, baixa renda, baixo volume"
+2925956,Rafael Jambeiro,BA,NE,20023,0,"Pequenas, baixa renda, baixo volume"
+2926004,Remanso,BA,NE,42957,3,"Pequenas, renda média-baixa, volume intermediário"
+2926202,Riachão das Neves,BA,NE,22352,0,"Pequenas, baixa renda, baixo volume"
+2926301,Riachão do Jacuípe,BA,NE,35251,0,"Pequenas, baixa renda, baixo volume"
+2926400,Riacho de Santana,BA,NE,32032,0,"Pequenas, baixa renda, baixo volume"
+2926608,Ribeira do Pombal,BA,NE,56449,3,"Pequenas, renda média-baixa, volume intermediário"
+2927002,Rio Real,BA,NE,36938,3,"Pequenas, renda média-baixa, volume intermediário"
+2927200,Ruy Barbosa,BA,NE,29575,0,"Pequenas, baixa renda, baixo volume"
+2927408,Salvador,BA,NE,2559945,2,Grandes cidades
+2927507,Santa Bárbara,BA,NE,21845,0,"Pequenas, baixa renda, baixo volume"
+2927705,Santa Cruz Cabrália,BA,NE,31148,0,"Pequenas, baixa renda, baixo volume"
+2928000,Santaluz,BA,NE,40196,0,"Pequenas, baixa renda, baixo volume"
+2928109,Santa Maria da Vitória,BA,NE,40486,0,"Pequenas, baixa renda, baixo volume"
+2928208,Santana,BA,NE,25531,0,"Pequenas, baixa renda, baixo volume"
+2928406,Santa Rita de Cássia,BA,NE,28932,0,"Pequenas, baixa renda, baixo volume"
+2928604,Santo Amaro,BA,NE,58384,3,"Pequenas, renda média-baixa, volume intermediário"
+2928703,Santo Antônio de Jesus,BA,NE,110268,2,Grandes cidades
+2928802,Santo Estêvão,BA,NE,55333,0,"Pequenas, baixa renda, baixo volume"
+2928901,São Desidério,BA,NE,35161,1,"Pequenas, renda alta, volume médio"
+2929107,São Felipe,BA,NE,20927,3,"Pequenas, renda média-baixa, volume intermediário"
+2929206,São Francisco do Conde,BA,NE,41272,1,"Pequenas, renda alta, volume médio"
+2929305,São Gonçalo dos Campos,BA,NE,42409,1,"Pequenas, renda alta, volume médio"
+2929503,São Sebastião do Passé,BA,NE,42951,3,"Pequenas, renda média-baixa, volume intermediário"
+2929909,Seabra,BA,NE,48894,0,"Pequenas, baixa renda, baixo volume"
+2930105,Senhor do Bonfim,BA,NE,78193,0,"Pequenas, baixa renda, baixo volume"
+2930154,Serra do Ramalho,BA,NE,36517,0,"Pequenas, baixa renda, baixo volume"
+2930204,Sento Sé,BA,NE,40310,0,"Pequenas, baixa renda, baixo volume"
+2930501,Serrinha,BA,NE,84928,0,"Pequenas, baixa renda, baixo volume"
+2930709,Simões Filho,BA,NE,120429,2,Grandes cidades
+2930774,Sobradinho,BA,NE,27222,3,"Pequenas, renda média-baixa, volume intermediário"
+2931004,Tanhaçu,BA,NE,21828,0,"Pequenas, baixa renda, baixo volume"
+2931350,Teixeira de Freitas,BA,NE,154114,2,Grandes cidades
+2931509,Teofilândia,BA,NE,21824,0,"Pequenas, baixa renda, baixo volume"
+2931905,Tucano,BA,NE,51067,0,"Pequenas, baixa renda, baixo volume"
+2932002,Uauá,BA,NE,25457,0,"Pequenas, baixa renda, baixo volume"
+2932705,Uruçuca,BA,NE,22178,0,"Pequenas, baixa renda, baixo volume"
+2932903,Valença,BA,NE,90075,0,"Pequenas, baixa renda, baixo volume"
+2933000,Valente,BA,NE,25138,0,"Pequenas, baixa renda, baixo volume"
+2933208,Vera Cruz,BA,NE,45386,3,"Pequenas, renda média-baixa, volume intermediário"
+2933307,Vitória da Conquista,BA,NE,398970,2,Grandes cidades
+2933505,Wenceslau Guimarães,BA,NE,25835,0,"Pequenas, baixa renda, baixo volume"
+2933604,Xique-Xique,BA,NE,47056,0,"Pequenas, baixa renda, baixo volume"
+3100203,Abaeté,MG,SE,23185,1,"Pequenas, renda alta, volume médio"
+3101102,Aimorés,MG,SE,26257,1,"Pequenas, renda alta, volume médio"
+3101508,Além Paraíba,MG,SE,30994,3,"Pequenas, renda média-baixa, volume intermediário"
+3101607,Alfenas,MG,SE,82637,1,"Pequenas, renda alta, volume médio"
+3101706,Almenara,MG,SE,42137,3,"Pequenas, renda média-baixa, volume intermediário"
+3102605,Andradas,MG,SE,42708,1,"Pequenas, renda alta, volume médio"
+3103405,Araçuaí,MG,SE,35124,3,"Pequenas, renda média-baixa, volume intermediário"
+3103504,Araguari,MG,SE,123959,1,"Pequenas, renda alta, volume médio"
+3104007,Araxá,MG,SE,119834,2,Grandes cidades
+3104205,Arcos,MG,SE,43941,1,"Pequenas, renda alta, volume médio"
+3105103,Bambuí,MG,SE,24258,1,"Pequenas, renda alta, volume médio"
+3105400,Barão de Cocais,MG,SE,32424,1,"Pequenas, renda alta, volume médio"
+3105608,Barbacena,MG,SE,129757,2,Grandes cidades
+3105905,Barroso,MG,SE,20640,1,"Pequenas, renda alta, volume médio"
+3106200,Belo Horizonte,MG,SE,2415451,2,Grandes cidades
+3106309,Belo Oriente,MG,SE,24587,1,"Pequenas, renda alta, volume médio"
+3106705,Betim,MG,SE,433902,2,Grandes cidades
+3107109,Boa Esperança,MG,SE,41547,1,"Pequenas, renda alta, volume médio"
+3107307,Bocaiúva,MG,SE,49919,1,"Pequenas, renda alta, volume médio"
+3107406,Bom Despacho,MG,SE,54738,1,"Pequenas, renda alta, volume médio"
+3108602,Brasília de Minas,MG,SE,33332,3,"Pequenas, renda média-baixa, volume intermediário"
+3109006,Brumadinho,MG,SE,41382,1,"Pequenas, renda alta, volume médio"
+3109303,Buritis,MG,SE,24860,1,"Pequenas, renda alta, volume médio"
+3109402,Buritizeiro,MG,SE,23756,1,"Pequenas, renda alta, volume médio"
+3110004,Caeté,MG,SE,39704,3,"Pequenas, renda média-baixa, volume intermediário"
+3110509,Camanducaia,MG,SE,28152,1,"Pequenas, renda alta, volume médio"
+3110608,Cambuí,MG,SE,31252,1,"Pequenas, renda alta, volume médio"
+3111002,Campestre,MG,SE,21167,0,"Pequenas, baixa renda, baixo volume"
+3111200,Campo Belo,MG,SE,54106,3,"Pequenas, renda média-baixa, volume intermediário"
+3111606,Campos Gerais,MG,SE,26693,3,"Pequenas, renda média-baixa, volume intermediário"
+3112307,Capelinha,MG,SE,42162,3,"Pequenas, renda média-baixa, volume intermediário"
+3113206,Carandaí,MG,SE,24436,1,"Pequenas, renda alta, volume médio"
+3113305,Carangola,MG,SE,32105,3,"Pequenas, renda média-baixa, volume intermediário"
+3113404,Caratinga,MG,SE,91082,1,"Pequenas, renda alta, volume médio"
+3114204,Carmo do Cajuru,MG,SE,24775,3,"Pequenas, renda média-baixa, volume intermediário"
+3114303,Carmo do Paranaíba,MG,SE,29872,1,"Pequenas, renda alta, volume médio"
+3114402,Carmo do Rio Claro,MG,SE,21545,1,"Pequenas, renda alta, volume médio"
+3115300,Cataguases,MG,SE,67600,3,"Pequenas, renda média-baixa, volume intermediário"
+3115508,Caxambu,MG,SE,21390,0,"Pequenas, baixa renda, baixo volume"
+3116605,Cláudio,MG,SE,32192,1,"Pequenas, renda alta, volume médio"
+3117306,Conceição das Alagoas,MG,SE,30589,1,"Pequenas, renda alta, volume médio"
+3117504,Conceição do Mato Dentro,MG,SE,24846,1,"Pequenas, renda alta, volume médio"
+3118007,Congonhas,MG,SE,55542,1,"Pequenas, renda alta, volume médio"
+3118304,Conselheiro Lafaiete,MG,SE,139858,2,Grandes cidades
+3118403,Conselheiro Pena,MG,SE,20989,0,"Pequenas, baixa renda, baixo volume"
+3118601,Contagem,MG,SE,652973,2,Grandes cidades
+3118809,Coração de Jesus,MG,SE,26125,3,"Pequenas, renda média-baixa, volume intermediário"
+3119104,Corinto,MG,SE,23981,3,"Pequenas, renda média-baixa, volume intermediário"
+3119302,Coromandel,MG,SE,30209,1,"Pequenas, renda alta, volume médio"
+3119401,Coronel Fabriciano,MG,SE,108857,3,"Pequenas, renda média-baixa, volume intermediário"
+3120904,Curvelo,MG,SE,84709,1,"Pequenas, renda alta, volume médio"
+3121605,Diamantina,MG,SE,49625,3,"Pequenas, renda média-baixa, volume intermediário"
+3122009,Divino,MG,SE,21521,0,"Pequenas, baixa renda, baixo volume"
+3122306,Divinópolis,MG,SE,244769,2,Grandes cidades
+3123601,Elói Mendes,MG,SE,27510,1,"Pequenas, renda alta, volume médio"
+3124005,Ervália,MG,SE,21222,0,"Pequenas, baixa renda, baixo volume"
+3124104,Esmeraldas,MG,SE,94543,3,"Pequenas, renda média-baixa, volume intermediário"
+3124203,Espera Feliz,MG,SE,24922,3,"Pequenas, renda média-baixa, volume intermediário"
+3124302,Espinosa,MG,SE,31366,0,"Pequenas, baixa renda, baixo volume"
+3125101,Extrema,MG,SE,60681,1,"Pequenas, renda alta, volume médio"
+3126109,Formiga,MG,SE,71113,1,"Pequenas, renda alta, volume médio"
+3126703,Francisco Sá,MG,SE,23691,1,"Pequenas, renda alta, volume médio"
+3127107,Frutal,MG,SE,61588,1,"Pequenas, renda alta, volume médio"
+3127701,Governador Valadares,MG,SE,266478,2,Grandes cidades
+3128006,Guanhães,MG,SE,33596,1,"Pequenas, renda alta, volume médio"
+3128709,Guaxupé,MG,SE,52862,1,"Pequenas, renda alta, volume médio"
+3129509,Ibiá,MG,SE,22515,1,"Pequenas, renda alta, volume médio"
+3129806,Ibirité,MG,SE,180404,2,Grandes cidades
+3130101,Igarapé,MG,SE,49729,3,"Pequenas, renda média-baixa, volume intermediário"
+3130903,Inhapim,MG,SE,22854,0,"Pequenas, baixa renda, baixo volume"
+3131208,Ipanema,MG,SE,20262,0,"Pequenas, baixa renda, baixo volume"
+3131307,Ipatinga,MG,SE,234930,2,Grandes cidades
+3131703,Itabira,MG,SE,118342,2,Grandes cidades
+3131901,Itabirito,MG,SE,56818,1,"Pequenas, renda alta, volume médio"
+3132404,Itajubá,MG,SE,97065,2,Grandes cidades
+3132503,Itamarandiba,MG,SE,34279,3,"Pequenas, renda média-baixa, volume intermediário"
+3132701,Itambacuri,MG,SE,21129,3,"Pequenas, renda média-baixa, volume intermediário"
+3133501,Itapecerica,MG,SE,21450,3,"Pequenas, renda média-baixa, volume intermediário"
+3133808,Itaúna,MG,SE,104002,1,"Pequenas, renda alta, volume médio"
+3134202,Ituiutaba,MG,SE,107133,1,"Pequenas, renda alta, volume médio"
+3134400,Iturama,MG,SE,40493,1,"Pequenas, renda alta, volume médio"
+3134608,Jaboticatubas,MG,SE,21609,3,"Pequenas, renda média-baixa, volume intermediário"
+3134905,Jacutinga,MG,SE,27060,1,"Pequenas, renda alta, volume médio"
+3135050,Jaíba,MG,SE,39884,3,"Pequenas, renda média-baixa, volume intermediário"
+3135100,Janaúba,MG,SE,73814,3,"Pequenas, renda média-baixa, volume intermediário"
+3135209,Januária,MG,SE,67157,3,"Pequenas, renda média-baixa, volume intermediário"
+3135803,Jequitinhonha,MG,SE,24523,3,"Pequenas, renda média-baixa, volume intermediário"
+3136207,João Monlevade,MG,SE,84198,2,Grandes cidades
+3136306,João Pinheiro,MG,SE,48906,1,"Pequenas, renda alta, volume médio"
+3136652,Juatuba,MG,SE,33730,1,"Pequenas, renda alta, volume médio"
+3136702,Juiz de Fora,MG,SE,569588,2,Grandes cidades
+3137205,Lagoa da Prata,MG,SE,54251,1,"Pequenas, renda alta, volume médio"
+3137601,Lagoa Santa,MG,SE,82544,2,Grandes cidades
+3137700,Lajinha,MG,SE,21577,1,"Pequenas, renda alta, volume médio"
+3137809,Lambari,MG,SE,21066,3,"Pequenas, renda média-baixa, volume intermediário"
+3138203,Lavras,MG,SE,111437,1,"Pequenas, renda alta, volume médio"
+3138401,Leopoldina,MG,SE,52779,1,"Pequenas, renda alta, volume médio"
+3139003,Machado,MG,SE,38788,1,"Pequenas, renda alta, volume médio"
+3139409,Manhuaçu,MG,SE,98067,1,"Pequenas, renda alta, volume médio"
+3139508,Manhumirim,MG,SE,20910,3,"Pequenas, renda média-baixa, volume intermediário"
+3139607,Mantena,MG,SE,27342,0,"Pequenas, baixa renda, baixo volume"
+3140001,Mariana,MG,SE,64929,2,Grandes cidades
+3140704,Mateus Leme,MG,SE,41371,3,"Pequenas, renda média-baixa, volume intermediário"
+3141108,Matozinhos,MG,SE,39753,1,"Pequenas, renda alta, volume médio"
+3141405,Medina,MG,SE,20421,0,"Pequenas, baixa renda, baixo volume"
+3141801,Minas Novas,MG,SE,23514,3,"Pequenas, renda média-baixa, volume intermediário"
+3142809,Monte Alegre de Minas,MG,SE,20748,1,"Pequenas, renda alta, volume médio"
+3142908,Monte Azul,MG,SE,20421,0,"Pequenas, baixa renda, baixo volume"
+3143104,Monte Carmelo,MG,SE,49637,1,"Pequenas, renda alta, volume médio"
+3143203,Monte Santo de Minas,MG,SE,21288,1,"Pequenas, renda alta, volume médio"
+3143302,Montes Claros,MG,SE,440700,2,Grandes cidades
+3143401,Monte Sião,MG,SE,25271,3,"Pequenas, renda média-baixa, volume intermediário"
+3143906,Muriaé,MG,SE,108716,2,Grandes cidades
+3144003,Mutum,MG,SE,28824,3,"Pequenas, renda média-baixa, volume intermediário"
+3144102,Muzambinho,MG,SE,22708,1,"Pequenas, renda alta, volume médio"
+3144300,Nanuque,MG,SE,34989,1,"Pequenas, renda alta, volume médio"
+3144607,Nepomuceno,MG,SE,25741,1,"Pequenas, renda alta, volume médio"
+3144805,Nova Lima,MG,SE,122683,2,Grandes cidades
+3145208,Nova Serrana,MG,SE,116570,2,Grandes cidades
+3145307,Novo Cruzeiro,MG,SE,27094,3,"Pequenas, renda média-baixa, volume intermediário"
+3145604,Oliveira,MG,SE,40599,1,"Pequenas, renda alta, volume médio"
+3145901,Ouro Branco,MG,SE,40853,1,"Pequenas, renda alta, volume médio"
+3146008,Ouro Fino,MG,SE,33340,1,"Pequenas, renda alta, volume médio"
+3146107,Ouro Preto,MG,SE,78210,2,Grandes cidades
+3147006,Paracatu,MG,SE,99578,2,Grandes cidades
+3147105,Pará de Minas,MG,SE,103611,2,Grandes cidades
+3147204,Paraguaçu,MG,SE,22541,1,"Pequenas, renda alta, volume médio"
+3147303,Paraisópolis,MG,SE,21143,3,"Pequenas, renda média-baixa, volume intermediário"
+3147402,Paraopeba,MG,SE,24993,1,"Pequenas, renda alta, volume médio"
+3147907,Passos,MG,SE,117349,2,Grandes cidades
+3148004,Patos de Minas,MG,SE,170404,2,Grandes cidades
+3148103,Patrocínio,MG,SE,94834,2,Grandes cidades
+3148707,Pedra Azul,MG,SE,25088,3,"Pequenas, renda média-baixa, volume intermediário"
+3149309,Pedro Leopoldo,MG,SE,65424,2,Grandes cidades
+3149903,Perdões,MG,SE,22154,1,"Pequenas, renda alta, volume médio"
+3151206,Pirapora,MG,SE,57873,1,"Pequenas, renda alta, volume médio"
+3151404,Pitangui,MG,SE,27929,3,"Pequenas, renda média-baixa, volume intermediário"
+3151503,Piumhi,MG,SE,38257,1,"Pequenas, renda alta, volume médio"
+3151800,Poços de Caldas,MG,SE,173100,2,Grandes cidades
+3152006,Pompéu,MG,SE,32570,3,"Pequenas, renda média-baixa, volume intermediário"
+3152105,Ponte Nova,MG,SE,59703,1,"Pequenas, renda alta, volume médio"
+3152204,Porteirinha,MG,SE,38714,3,"Pequenas, renda média-baixa, volume intermediário"
+3152501,Pouso Alegre,MG,SE,163439,2,Grandes cidades
+3152808,Prata,MG,SE,29903,1,"Pequenas, renda alta, volume médio"
+3154002,Raul Soares,MG,SE,23866,0,"Pequenas, baixa renda, baixo volume"
+3154606,Ribeirão das Neves,MG,SE,348996,2,Grandes cidades
+3155603,Rio Pardo de Minas,MG,SE,29083,3,"Pequenas, renda média-baixa, volume intermediário"
+3156700,Sabará,MG,SE,134850,2,Grandes cidades
+3156908,Sacramento,MG,SE,28251,1,"Pequenas, renda alta, volume médio"
+3157005,Salinas,MG,SE,41826,3,"Pequenas, renda média-baixa, volume intermediário"
+3157203,Santa Bárbara,MG,SE,32068,3,"Pequenas, renda média-baixa, volume intermediário"
+3157807,Santa Luzia,MG,SE,231473,2,Grandes cidades
+3158953,Santana do Paraíso,MG,SE,49978,3,"Pequenas, renda média-baixa, volume intermediário"
+3159605,Santa Rita do Sapucaí,MG,SE,42703,1,"Pequenas, renda alta, volume médio"
+3159803,Santa Vitória,MG,SE,22073,1,"Pequenas, renda alta, volume médio"
+3160405,Santo Antônio do Monte,MG,SE,28549,1,"Pequenas, renda alta, volume médio"
+3160702,Santos Dumont,MG,SE,43054,3,"Pequenas, renda média-baixa, volume intermediário"
+3161106,São Francisco,MG,SE,54208,3,"Pequenas, renda média-baixa, volume intermediário"
+3162005,São Gonçalo do Sapucaí,MG,SE,24513,1,"Pequenas, renda alta, volume médio"
+3162104,São Gotardo,MG,SE,44364,3,"Pequenas, renda média-baixa, volume intermediário"
+3162401,São João da Ponte,MG,SE,24128,3,"Pequenas, renda média-baixa, volume intermediário"
+3162500,São João del Rei,MG,SE,94852,2,Grandes cidades
+3162708,São João do Paraíso,MG,SE,24802,0,"Pequenas, baixa renda, baixo volume"
+3162906,São João Nepomuceno,MG,SE,26577,3,"Pequenas, renda média-baixa, volume intermediário"
+3162922,São Joaquim de Bicas,MG,SE,37509,3,"Pequenas, renda média-baixa, volume intermediário"
+3162955,São José da Lapa,MG,SE,28445,3,"Pequenas, renda média-baixa, volume intermediário"
+3163706,São Lourenço,MG,SE,47071,3,"Pequenas, renda média-baixa, volume intermediário"
+3164704,São Sebastião do Paraíso,MG,SE,75593,1,"Pequenas, renda alta, volume médio"
+3165537,Sarzedo,MG,SE,40585,1,"Pequenas, renda alta, volume médio"
+3167103,Serro,MG,SE,22695,0,"Pequenas, baixa renda, baixo volume"
+3167202,Sete Lagoas,MG,SE,239833,2,Grandes cidades
+3167608,Simonésia,MG,SE,20518,0,"Pequenas, baixa renda, baixo volume"
+3168002,Taiobeiras,MG,SE,34675,0,"Pequenas, baixa renda, baixo volume"
+3168606,Teófilo Otoni,MG,SE,143115,2,Grandes cidades
+3168705,Timóteo,MG,SE,84253,2,Grandes cidades
+3169307,Três Corações,MG,SE,78492,1,"Pequenas, renda alta, volume médio"
+3169356,Três Marias,MG,SE,30040,1,"Pequenas, renda alta, volume médio"
+3169406,Três Pontas,MG,SE,57325,1,"Pequenas, renda alta, volume médio"
+3169604,Tupaciguara,MG,SE,26679,1,"Pequenas, renda alta, volume médio"
+3169703,Turmalina,MG,SE,20882,3,"Pequenas, renda média-baixa, volume intermediário"
+3169901,Ubá,MG,SE,107613,2,Grandes cidades
+3170107,Uberaba,MG,SE,359275,2,Grandes cidades
+3170206,Uberlândia,MG,SE,768339,2,Grandes cidades
+3170404,Unaí,MG,SE,91884,1,"Pequenas, renda alta, volume médio"
+3170701,Varginha,MG,SE,144503,2,Grandes cidades
+3170800,Várzea da Palma,MG,SE,34475,3,"Pequenas, renda média-baixa, volume intermediário"
+3171006,Vazante,MG,SE,20483,1,"Pequenas, renda alta, volume médio"
+3171204,Vespasiano,MG,SE,140004,2,Grandes cidades
+3171303,Viçosa,MG,SE,79797,3,"Pequenas, renda média-baixa, volume intermediário"
+3172004,Visconde do Rio Branco,MG,SE,40809,1,"Pequenas, renda alta, volume médio"
+3200102,Afonso Cláudio,ES,SE,32479,3,"Pequenas, renda média-baixa, volume intermediário"
+3200201,Alegre,ES,SE,30693,3,"Pequenas, renda média-baixa, volume intermediário"
+3200409,Anchieta,ES,SE,33397,1,"Pequenas, renda alta, volume médio"
+3200607,Aracruz,ES,SE,104304,2,Grandes cidades
+3200805,Baixo Guandu,ES,SE,32930,3,"Pequenas, renda média-baixa, volume intermediário"
+3200904,Barra de São Francisco,ES,SE,45574,3,"Pequenas, renda média-baixa, volume intermediário"
+3201209,Cachoeiro de Itapemirim,ES,SE,198367,2,Grandes cidades
+3201308,Cariacica,ES,SE,376914,2,Grandes cidades
+3201407,Castelo,ES,SE,39747,3,"Pequenas, renda média-baixa, volume intermediário"
+3201506,Colatina,ES,SE,130043,2,Grandes cidades
+3201605,Conceição da Barra,ES,SE,28891,3,"Pequenas, renda média-baixa, volume intermediário"
+3201902,Domingos Martins,ES,SE,38498,1,"Pequenas, renda alta, volume médio"
+3202108,Ecoporanga,ES,SE,22554,3,"Pequenas, renda média-baixa, volume intermediário"
+3202306,Guaçuí,ES,SE,31528,3,"Pequenas, renda média-baixa, volume intermediário"
+3202405,Guarapari,ES,SE,137659,2,Grandes cidades
+3202454,Ibatiba,ES,SE,27765,3,"Pequenas, renda média-baixa, volume intermediário"
+3202801,Itapemirim,ES,SE,44621,1,"Pequenas, renda alta, volume médio"
+3203007,Iúna,ES,SE,30626,3,"Pequenas, renda média-baixa, volume intermediário"
+3203056,Jaguaré,ES,SE,31858,1,"Pequenas, renda alta, volume médio"
+3203205,Linhares,ES,SE,185621,2,Grandes cidades
+3203320,Marataízes,ES,SE,46461,1,"Pequenas, renda alta, volume médio"
+3203403,Mimoso do Sul,ES,SE,25011,1,"Pequenas, renda alta, volume médio"
+3203908,Nova Venécia,ES,SE,52531,1,"Pequenas, renda alta, volume médio"
+3204054,Pedro Canário,ES,SE,21803,0,"Pequenas, baixa renda, baixo volume"
+3204104,Pinheiros,ES,SE,24861,1,"Pequenas, renda alta, volume médio"
+3204203,Piúma,ES,SE,24176,3,"Pequenas, renda média-baixa, volume intermediário"
+3204351,Rio Bananal,ES,SE,20467,1,"Pequenas, renda alta, volume médio"
+3204559,Santa Maria de Jetibá,ES,SE,45975,1,"Pequenas, renda alta, volume médio"
+3204609,Santa Teresa,ES,SE,23977,1,"Pequenas, renda alta, volume médio"
+3204708,São Gabriel da Palha,ES,SE,34313,1,"Pequenas, renda alta, volume médio"
+3204906,São Mateus,ES,SE,135450,2,Grandes cidades
+3205002,Serra,ES,SE,586901,2,Grandes cidades
+3205010,Sooretama,ES,SE,28876,3,"Pequenas, renda média-baixa, volume intermediário"
+3205036,Vargem Alta,ES,SE,20413,0,"Pequenas, baixa renda, baixo volume"
+3205069,Venda Nova do Imigrante,ES,SE,25630,1,"Pequenas, renda alta, volume médio"
+3205101,Viana,ES,SE,79611,2,Grandes cidades
+3205200,Vila Velha,ES,SE,510512,2,Grandes cidades
+3205309,Vitória,ES,SE,343935,2,Grandes cidades
+3300100,Angra dos Reis,RJ,SE,179152,2,Grandes cidades
+3300209,Araruama,RJ,SE,137922,2,Grandes cidades
+3300233,Armação dos Búzios,RJ,SE,44365,1,"Pequenas, renda alta, volume médio"
+3300258,Arraial do Cabo,RJ,SE,32835,1,"Pequenas, renda alta, volume médio"
+3300308,Barra do Piraí,RJ,SE,98508,3,"Pequenas, renda média-baixa, volume intermediário"
+3300407,Barra Mansa,RJ,SE,181675,2,Grandes cidades
+3300456,Belford Roxo,RJ,SE,518442,2,Grandes cidades
+3300506,Bom Jardim,RJ,SE,29769,1,"Pequenas, renda alta, volume médio"
+3300605,Bom Jesus do Itabapoana,RJ,SE,37178,3,"Pequenas, renda média-baixa, volume intermediário"
+3300704,Cabo Frio,RJ,SE,236772,2,Grandes cidades
+3300803,Cachoeiras de Macacu,RJ,SE,59873,3,"Pequenas, renda média-baixa, volume intermediário"
+3301009,Campos dos Goytacazes,RJ,SE,519378,2,Grandes cidades
+3301108,Cantagalo,RJ,SE,20023,1,"Pequenas, renda alta, volume médio"
+3301306,Casimiro de Abreu,RJ,SE,48672,1,"Pequenas, renda alta, volume médio"
+3301405,Conceição de Macabu,RJ,SE,21771,3,"Pequenas, renda média-baixa, volume intermediário"
+3301504,Cordeiro,RJ,SE,21422,3,"Pequenas, renda média-baixa, volume intermediário"
+3301702,Duque de Caxias,RJ,SE,866167,2,Grandes cidades
+3301850,Guapimirim,RJ,SE,54316,3,"Pequenas, renda média-baixa, volume intermediário"
+3301876,Iguaba Grande,RJ,SE,29681,3,"Pequenas, renda média-baixa, volume intermediário"
+3301900,Itaboraí,RJ,SE,240169,2,Grandes cidades
+3302007,Itaguaí,RJ,SE,124040,2,Grandes cidades
+3302106,Itaocara,RJ,SE,23646,3,"Pequenas, renda média-baixa, volume intermediário"
+3302205,Itaperuna,RJ,SE,107322,2,Grandes cidades
+3302254,Itatiaia,RJ,SE,32721,1,"Pequenas, renda alta, volume médio"
+3302270,Japeri,RJ,SE,102182,3,"Pequenas, renda média-baixa, volume intermediário"
+3302403,Macaé,RJ,SE,264583,2,Grandes cidades
+3302502,Magé,RJ,SE,244166,2,Grandes cidades
+3302601,Mangaratiba,RJ,SE,43677,1,"Pequenas, renda alta, volume médio"
+3302700,Maricá,RJ,SE,212703,2,Grandes cidades
+3302858,Mesquita,RJ,SE,178780,2,Grandes cidades
+3302908,Miguel Pereira,RJ,SE,28151,3,"Pequenas, renda média-baixa, volume intermediário"
+3303005,Miracema,RJ,SE,28418,3,"Pequenas, renda média-baixa, volume intermediário"
+3303203,Nilópolis,RJ,SE,155478,2,Grandes cidades
+3303302,Niterói,RJ,SE,516820,2,Grandes cidades
+3303401,Nova Friburgo,RJ,SE,203460,2,Grandes cidades
+3303500,Nova Iguaçu,RJ,SE,843367,2,Grandes cidades
+3303609,Paracambi,RJ,SE,43451,3,"Pequenas, renda média-baixa, volume intermediário"
+3303708,Paraíba do Sul,RJ,SE,44485,3,"Pequenas, renda média-baixa, volume intermediário"
+3303807,Paraty,RJ,SE,47694,1,"Pequenas, renda alta, volume médio"
+3303856,Paty do Alferes,RJ,SE,31382,3,"Pequenas, renda média-baixa, volume intermediário"
+3303906,Petrópolis,RJ,SE,294954,2,Grandes cidades
+3303955,Pinheiral,RJ,SE,25102,3,"Pequenas, renda média-baixa, volume intermediário"
+3304003,Piraí,RJ,SE,29072,1,"Pequenas, renda alta, volume médio"
+3304110,Porto Real,RJ,SE,21101,1,"Pequenas, renda alta, volume médio"
+3304144,Queimados,RJ,SE,149155,2,Grandes cidades
+3304151,Quissamã,RJ,SE,23149,1,"Pequenas, renda alta, volume médio"
+3304201,Resende,RJ,SE,137739,2,Grandes cidades
+3304300,Rio Bonito,RJ,SE,59147,1,"Pequenas, renda alta, volume médio"
+3304524,Rio das Ostras,RJ,SE,168626,2,Grandes cidades
+3304557,Rio de Janeiro,RJ,SE,6731133,2,Grandes cidades
+3304706,Santo Antônio de Pádua,RJ,SE,43703,1,"Pequenas, renda alta, volume médio"
+3304755,São Francisco de Itabapoana,RJ,SE,47411,3,"Pequenas, renda média-baixa, volume intermediário"
+3304805,São Fidélis,RJ,SE,41220,3,"Pequenas, renda média-baixa, volume intermediário"
+3304904,São Gonçalo,RJ,SE,959977,2,Grandes cidades
+3305000,São João da Barra,RJ,SE,38756,1,"Pequenas, renda alta, volume médio"
+3305109,São João de Meriti,RJ,SE,466487,2,Grandes cidades
+3305158,São José do Vale do Rio Preto,RJ,SE,22775,1,"Pequenas, renda alta, volume médio"
+3305208,São Pedro da Aldeia,RJ,SE,110735,2,Grandes cidades
+3305505,Saquarema,RJ,SE,95355,2,Grandes cidades
+3305554,Seropédica,RJ,SE,84821,2,Grandes cidades
+3305604,Silva Jardim,RJ,SE,22029,3,"Pequenas, renda média-baixa, volume intermediário"
+3305752,Tanguá,RJ,SE,32868,3,"Pequenas, renda média-baixa, volume intermediário"
+3305802,Teresópolis,RJ,SE,176772,2,Grandes cidades
+3306008,Três Rios,RJ,SE,82329,1,"Pequenas, renda alta, volume médio"
+3306107,Valença,RJ,SE,71442,1,"Pequenas, renda alta, volume médio"
+3306206,Vassouras,RJ,SE,35908,3,"Pequenas, renda média-baixa, volume intermediário"
+3306305,Volta Redonda,RJ,SE,280006,2,Grandes cidades
+3500105,Adamantina,SP,SE,35701,1,"Pequenas, renda alta, volume médio"
+3500303,Aguaí,SP,SE,32884,1,"Pequenas, renda alta, volume médio"
+3500709,Agudos,SP,SE,39084,1,"Pequenas, renda alta, volume médio"
+3501301,Álvares Machado,SP,SE,28508,1,"Pequenas, renda alta, volume médio"
+3501608,Americana,SP,SE,248392,2,Grandes cidades
+3501707,Américo Brasiliense,SP,SE,33663,1,"Pequenas, renda alta, volume médio"
+3501905,Amparo,SP,SE,69859,1,"Pequenas, renda alta, volume médio"
+3502101,Andradina,SP,SE,61761,1,"Pequenas, renda alta, volume médio"
+3502200,Angatuba,SP,SE,24628,1,"Pequenas, renda alta, volume médio"
+3502507,Aparecida,SP,SE,33067,1,"Pequenas, renda alta, volume médio"
+3502705,Apiaí,SP,SE,24831,1,"Pequenas, renda alta, volume médio"
+3502754,Araçariguama,SP,SE,22448,1,"Pequenas, renda alta, volume médio"
+3502804,Araçatuba,SP,SE,208987,2,Grandes cidades
+3502903,Araçoiaba da Serra,SP,SE,33989,1,"Pequenas, renda alta, volume médio"
+3503208,Araraquara,SP,SE,254508,2,Grandes cidades
+3503307,Araras,SP,SE,136113,2,Grandes cidades
+3503802,Artur Nogueira,SP,SE,53686,1,"Pequenas, renda alta, volume médio"
+3503901,Arujá,SP,SE,90644,2,Grandes cidades
+3504008,Assis,SP,SE,105051,1,"Pequenas, renda alta, volume médio"
+3504107,Atibaia,SP,SE,168162,2,Grandes cidades
+3504503,Avaré,SP,SE,96764,2,Grandes cidades
+3504602,Bady Bassitt,SP,SE,29738,1,"Pequenas, renda alta, volume médio"
+3505203,Bariri,SP,SE,32406,1,"Pequenas, renda alta, volume médio"
+3505302,Barra Bonita,SP,SE,35102,1,"Pequenas, renda alta, volume médio"
+3505500,Barretos,SP,SE,127276,2,Grandes cidades
+3505609,Barrinha,SP,SE,33414,3,"Pequenas, renda média-baixa, volume intermediário"
+3505708,Barueri,SP,SE,336015,2,Grandes cidades
+3505807,Bastos,SP,SE,21968,1,"Pequenas, renda alta, volume médio"
+3505906,Batatais,SP,SE,59999,1,"Pequenas, renda alta, volume médio"
+3506003,Bauru,SP,SE,394028,2,Grandes cidades
+3506102,Bebedouro,SP,SE,78298,1,"Pequenas, renda alta, volume médio"
+3506359,Bertioga,SP,SE,67941,2,Grandes cidades
+3506508,Birigui,SP,SE,123655,2,Grandes cidades
+3506607,Biritiba Mirim,SP,SE,30599,3,"Pequenas, renda média-baixa, volume intermediário"
+3507001,Boituva,SP,SE,64240,2,Grandes cidades
+3507100,Bom Jesus dos Perdões,SP,SE,22648,1,"Pequenas, renda alta, volume médio"
+3507506,Botucatu,SP,SE,151600,2,Grandes cidades
+3507605,Bragança Paulista,SP,SE,186631,2,Grandes cidades
+3507803,Brodowski,SP,SE,26446,1,"Pequenas, renda alta, volume médio"
+3507902,Brotas,SP,SE,24571,1,"Pequenas, renda alta, volume médio"
+3508009,Buri,SP,SE,20783,1,"Pequenas, renda alta, volume médio"
+3508405,Cabreúva,SP,SE,48815,1,"Pequenas, renda alta, volume médio"
+3508504,Caçapava,SP,SE,100422,2,Grandes cidades
+3508603,Cachoeira Paulista,SP,SE,32579,3,"Pequenas, renda média-baixa, volume intermediário"
+3509007,Caieiras,SP,SE,98810,2,Grandes cidades
+3509205,Cajamar,SP,SE,99249,2,Grandes cidades
+3509254,Cajati,SP,SE,29267,1,"Pequenas, renda alta, volume médio"
+3509403,Cajuru,SP,SE,24247,1,"Pequenas, renda alta, volume médio"
+3509502,Campinas,SP,SE,1189761,2,Grandes cidades
+3509601,Campo Limpo Paulista,SP,SE,79890,2,Grandes cidades
+3509700,Campos do Jordão,SP,SE,47932,1,"Pequenas, renda alta, volume médio"
+3510005,Cândido Mota,SP,SE,30144,1,"Pequenas, renda alta, volume médio"
+3510203,Capão Bonito,SP,SE,47415,1,"Pequenas, renda alta, volume médio"
+3510302,Capela do Alto,SP,SE,23939,3,"Pequenas, renda média-baixa, volume intermediário"
+3510401,Capivari,SP,SE,51415,1,"Pequenas, renda alta, volume médio"
+3510500,Caraguatatuba,SP,SE,143291,2,Grandes cidades
+3510609,Carapicuíba,SP,SE,398772,2,Grandes cidades
+3510807,Casa Branca,SP,SE,28773,1,"Pequenas, renda alta, volume médio"
+3511003,Castilho,SP,SE,20545,1,"Pequenas, renda alta, volume médio"
+3511102,Catanduva,SP,SE,119368,2,Grandes cidades
+3511409,Cerqueira César,SP,SE,22329,1,"Pequenas, renda alta, volume médio"
+3511508,Cerquilho,SP,SE,46547,1,"Pequenas, renda alta, volume médio"
+3512209,Conchal,SP,SE,29220,1,"Pequenas, renda alta, volume médio"
+3512407,Cordeirópolis,SP,SE,25390,1,"Pequenas, renda alta, volume médio"
+3512803,Cosmópolis,SP,SE,61196,1,"Pequenas, renda alta, volume médio"
+3513009,Cotia,SP,SE,291704,2,Grandes cidades
+3513108,Cravinhos,SP,SE,34356,1,"Pequenas, renda alta, volume médio"
+3513405,Cruzeiro,SP,SE,76381,2,Grandes cidades
+3513504,Cubatão,SP,SE,114681,2,Grandes cidades
+3513603,Cunha,SP,SE,22467,0,"Pequenas, baixa renda, baixo volume"
+3513702,Descalvado,SP,SE,32685,1,"Pequenas, renda alta, volume médio"
+3513801,Diadema,SP,SE,403802,2,Grandes cidades
+3514106,Dois Córregos,SP,SE,24839,1,"Pequenas, renda alta, volume médio"
+3514403,Dracena,SP,SE,46800,1,"Pequenas, renda alta, volume médio"
+3515004,Embu das Artes,SP,SE,260113,2,Grandes cidades
+3515103,Embu-Guaçu,SP,SE,69041,3,"Pequenas, renda média-baixa, volume intermediário"
+3515152,Engenheiro Coelho,SP,SE,20377,1,"Pequenas, renda alta, volume médio"
+3515186,Espírito Santo do Pinhal,SP,SE,40547,1,"Pequenas, renda alta, volume médio"
+3515509,Fernandópolis,SP,SE,73706,1,"Pequenas, renda alta, volume médio"
+3515707,Ferraz de Vasconcelos,SP,SE,186816,2,Grandes cidades
+3516200,Franca,SP,SE,366534,2,Grandes cidades
+3516309,Francisco Morato,SP,SE,171806,2,Grandes cidades
+3516408,Franco da Rocha,SP,SE,150648,2,Grandes cidades
+3516705,Garça,SP,SE,43051,1,"Pequenas, renda alta, volume médio"
+3517406,Guaíra,SP,SE,40547,1,"Pequenas, renda alta, volume médio"
+3517505,Guapiaçu,SP,SE,22562,1,"Pequenas, renda alta, volume médio"
+3518206,Guararapes,SP,SE,31902,1,"Pequenas, renda alta, volume médio"
+3518305,Guararema,SP,SE,32785,1,"Pequenas, renda alta, volume médio"
+3518404,Guaratinguetá,SP,SE,122100,2,Grandes cidades
+3518602,Guariba,SP,SE,38740,1,"Pequenas, renda alta, volume médio"
+3518701,Guarujá,SP,SE,294780,2,Grandes cidades
+3518800,Guarulhos,SP,SE,1351284,2,Grandes cidades
+3519071,Hortolândia,SP,SE,250195,2,Grandes cidades
+3519303,Ibaté,SP,SE,33204,1,"Pequenas, renda alta, volume médio"
+3519600,Ibitinga,SP,SE,62353,1,"Pequenas, renda alta, volume médio"
+3519709,Ibiúna,SP,SE,77936,2,Grandes cidades
+3520004,Igaraçu do Tietê,SP,SE,23414,3,"Pequenas, renda média-baixa, volume intermediário"
+3520103,Igarapava,SP,SE,26643,1,"Pequenas, renda alta, volume médio"
+3520301,Iguape,SP,SE,29900,1,"Pequenas, renda alta, volume médio"
+3520400,Ilhabela,SP,SE,36766,1,"Pequenas, renda alta, volume médio"
+3520442,Ilha Solteira,SP,SE,26272,1,"Pequenas, renda alta, volume médio"
+3520509,Indaiatuba,SP,SE,271322,2,Grandes cidades
+3521002,Iperó,SP,SE,38527,3,"Pequenas, renda média-baixa, volume intermediário"
+3521408,Iracemápolis,SP,SE,22559,1,"Pequenas, renda alta, volume médio"
+3521804,Itaí,SP,SE,26023,1,"Pequenas, renda alta, volume médio"
+3522109,Itanhaém,SP,SE,119274,2,Grandes cidades
+3522208,Itapecerica da Serra,SP,SE,163187,2,Grandes cidades
+3522307,Itapetininga,SP,SE,164687,2,Grandes cidades
+3522406,Itapeva,SP,SE,92454,2,Grandes cidades
+3522505,Itapevi,SP,SE,243967,2,Grandes cidades
+3522604,Itapira,SP,SE,74145,2,Grandes cidades
+3522703,Itápolis,SP,SE,40429,1,"Pequenas, renda alta, volume médio"
+3523107,Itaquaquecetuba,SP,SE,384436,2,Grandes cidades
+3523206,Itararé,SP,SE,45111,3,"Pequenas, renda média-baixa, volume intermediário"
+3523404,Itatiba,SP,SE,127729,2,Grandes cidades
+3523909,Itu,SP,SE,175483,2,Grandes cidades
+3524006,Itupeva,SP,SE,75776,2,Grandes cidades
+3524105,Ituverava,SP,SE,38379,1,"Pequenas, renda alta, volume médio"
+3524303,Jaboticabal,SP,SE,73479,1,"Pequenas, renda alta, volume médio"
+3524402,Jacareí,SP,SE,251848,2,Grandes cidades
+3524709,Jaguariúna,SP,SE,62764,1,"Pequenas, renda alta, volume médio"
+3524808,Jales,SP,SE,50132,1,"Pequenas, renda alta, volume médio"
+3525003,Jandira,SP,SE,121848,2,Grandes cidades
+3525102,Jardinópolis,SP,SE,47354,1,"Pequenas, renda alta, volume médio"
+3525201,Jarinu,SP,SE,40433,1,"Pequenas, renda alta, volume médio"
+3525300,Jaú,SP,SE,137486,2,Grandes cidades
+3525706,José Bonifácio,SP,SE,38111,1,"Pequenas, renda alta, volume médio"
+3525904,Jundiaí,SP,SE,465277,2,Grandes cidades
+3526001,Junqueirópolis,SP,SE,20991,1,"Pequenas, renda alta, volume médio"
+3526209,Juquitiba,SP,SE,27929,3,"Pequenas, renda média-baixa, volume intermediário"
+3526407,Laranjal Paulista,SP,SE,27075,1,"Pequenas, renda alta, volume médio"
+3526704,Leme,SP,SE,101734,2,Grandes cidades
+3526803,Lençóis Paulista,SP,SE,68724,1,"Pequenas, renda alta, volume médio"
+3526902,Limeira,SP,SE,301780,2,Grandes cidades
+3527108,Lins,SP,SE,76946,1,"Pequenas, renda alta, volume médio"
+3527207,Lorena,SP,SE,87551,2,Grandes cidades
+3527306,Louveira,SP,SE,55314,2,Grandes cidades
+3527405,Lucélia,SP,SE,20383,3,"Pequenas, renda média-baixa, volume intermediário"
+3528403,Mairinque,SP,SE,52092,2,Grandes cidades
+3528502,Mairiporã,SP,SE,98241,2,Grandes cidades
+3529005,Marília,SP,SE,247992,2,Grandes cidades
+3529203,Martinópolis,SP,SE,25260,1,"Pequenas, renda alta, volume médio"
+3529302,Matão,SP,SE,81144,1,"Pequenas, renda alta, volume médio"
+3529401,Mauá,SP,SE,429064,2,Grandes cidades
+3530102,Mirandópolis,SP,SE,28770,3,"Pequenas, renda média-baixa, volume intermediário"
+3530300,Mirassol,SP,SE,66102,1,"Pequenas, renda alta, volume médio"
+3530508,Mococa,SP,SE,69415,1,"Pequenas, renda alta, volume médio"
+3530607,Mogi das Cruzes,SP,SE,472255,2,Grandes cidades
+3530706,Mogi Guaçu,SP,SE,160841,2,Grandes cidades
+3530805,Mogi Mirim,SP,SE,95929,2,Grandes cidades
+3531100,Mongaguá,SP,SE,65321,2,Grandes cidades
+3531308,Monte Alto,SP,SE,48787,1,"Pequenas, renda alta, volume médio"
+3531407,Monte Aprazível,SP,SE,22684,1,"Pequenas, renda alta, volume médio"
+3531803,Monte Mor,SP,SE,68311,2,Grandes cidades
+3531902,Morro Agudo,SP,SE,28485,1,"Pequenas, renda alta, volume médio"
+3533403,Nova Odessa,SP,SE,64924,1,"Pequenas, renda alta, volume médio"
+3533502,Novo Horizonte,SP,SE,39548,1,"Pequenas, renda alta, volume médio"
+3533908,Olímpia,SP,SE,57028,1,"Pequenas, renda alta, volume médio"
+3534302,Orlândia,SP,SE,39099,1,"Pequenas, renda alta, volume médio"
+3534401,Osasco,SP,SE,761441,2,Grandes cidades
+3534609,Osvaldo Cruz,SP,SE,32123,1,"Pequenas, renda alta, volume médio"
+3534708,Ourinhos,SP,SE,106941,2,Grandes cidades
+3535507,Paraguaçu Paulista,SP,SE,42014,1,"Pequenas, renda alta, volume médio"
+3536505,Paulínia,SP,SE,117554,2,Grandes cidades
+3536703,Pederneiras,SP,SE,46439,1,"Pequenas, renda alta, volume médio"
+3537107,Pedreira,SP,SE,44433,1,"Pequenas, renda alta, volume médio"
+3537305,Penápolis,SP,SE,63523,1,"Pequenas, renda alta, volume médio"
+3537404,Pereira Barreto,SP,SE,24334,1,"Pequenas, renda alta, volume médio"
+3537602,Peruíbe,SP,SE,70891,2,Grandes cidades
+3537800,Piedade,SP,SE,54291,2,Grandes cidades
+3537909,Pilar do Sul,SP,SE,28496,1,"Pequenas, renda alta, volume médio"
+3538006,Pindamonhangaba,SP,SE,173267,2,Grandes cidades
+3538600,Piracaia,SP,SE,26823,1,"Pequenas, renda alta, volume médio"
+3538709,Piracicaba,SP,SE,442635,2,Grandes cidades
+3538808,Piraju,SP,SE,30324,1,"Pequenas, renda alta, volume médio"
+3538907,Pirajuí,SP,SE,22726,1,"Pequenas, renda alta, volume médio"
+3539202,Pirapozinho,SP,SE,26125,1,"Pequenas, renda alta, volume médio"
+3539301,Pirassununga,SP,SE,75701,1,"Pequenas, renda alta, volume médio"
+3539509,Pitangueiras,SP,SE,34311,1,"Pequenas, renda alta, volume médio"
+3539806,Poá,SP,SE,106288,2,Grandes cidades
+3540002,Pompéia,SP,SE,20528,1,"Pequenas, renda alta, volume médio"
+3540200,Pontal,SP,SE,38206,1,"Pequenas, renda alta, volume médio"
+3540606,Porto Feliz,SP,SE,58837,2,Grandes cidades
+3540705,Porto Ferreira,SP,SE,54005,1,"Pequenas, renda alta, volume médio"
+3540754,Potim,SP,SE,20831,3,"Pequenas, renda média-baixa, volume intermediário"
+3541000,Praia Grande,SP,SE,371190,2,Grandes cidades
+3541307,Presidente Epitácio,SP,SE,40267,1,"Pequenas, renda alta, volume médio"
+3541406,Presidente Prudente,SP,SE,235264,2,Grandes cidades
+3541505,Presidente Venceslau,SP,SE,35728,1,"Pequenas, renda alta, volume médio"
+3541604,Promissão,SP,SE,35957,1,"Pequenas, renda alta, volume médio"
+3542206,Rancharia,SP,SE,29381,1,"Pequenas, renda alta, volume médio"
+3542404,Regente Feijó,SP,SE,20671,1,"Pequenas, renda alta, volume médio"
+3542602,Registro,SP,SE,62101,2,Grandes cidades
+3543303,Ribeirão Pires,SP,SE,119023,2,Grandes cidades
+3543402,Ribeirão Preto,SP,SE,734538,2,Grandes cidades
+3543907,Rio Claro,SP,SE,210794,2,Grandes cidades
+3544004,Rio das Pedras,SP,SE,32386,1,"Pequenas, renda alta, volume médio"
+3544103,Rio Grande da Serra,SP,SE,45331,3,"Pequenas, renda média-baixa, volume intermediário"
+3545209,Salto,SP,SE,141994,2,Grandes cidades
+3545308,Salto de Pirapora,SP,SE,45373,1,"Pequenas, renda alta, volume médio"
+3545803,Santa Bárbara d'Oeste,SP,SE,189562,2,Grandes cidades
+3546306,Santa Cruz das Palmeiras,SP,SE,29456,3,"Pequenas, renda média-baixa, volume intermediário"
+3546405,Santa Cruz do Rio Pardo,SP,SE,47833,1,"Pequenas, renda alta, volume médio"
+3546603,Santa Fé do Sul,SP,SE,36458,1,"Pequenas, renda alta, volume médio"
+3546702,Santa Gertrudes,SP,SE,23249,1,"Pequenas, renda alta, volume médio"
+3546801,Santa Isabel,SP,SE,54775,2,Grandes cidades
+3547304,Santana de Parnaíba,SP,SE,165193,2,Grandes cidades
+3547502,Santa Rita do Passa Quatro,SP,SE,24938,1,"Pequenas, renda alta, volume médio"
+3547601,Santa Rosa de Viterbo,SP,SE,23697,1,"Pequenas, renda alta, volume médio"
+3547809,Santo André,SP,SE,784290,2,Grandes cidades
+3548005,Santo Antônio de Posse,SP,SE,23945,1,"Pequenas, renda alta, volume médio"
+3548500,Santos,SP,SE,429528,2,Grandes cidades
+3548708,São Bernardo do Campo,SP,SE,842558,2,Grandes cidades
+3548807,São Caetano do Sul,SP,SE,173216,2,Grandes cidades
+3548906,São Carlos,SP,SE,267441,2,Grandes cidades
+3549102,São João da Boa Vista,SP,SE,96365,1,"Pequenas, renda alta, volume médio"
+3549409,São Joaquim da Barra,SP,SE,49948,1,"Pequenas, renda alta, volume médio"
+3549706,São José do Rio Pardo,SP,SE,53437,1,"Pequenas, renda alta, volume médio"
+3549805,São José do Rio Preto,SP,SE,506466,2,Grandes cidades
+3549904,São José dos Campos,SP,SE,729153,2,Grandes cidades
+3550100,São Manuel,SP,SE,38099,1,"Pequenas, renda alta, volume médio"
+3550209,São Miguel Arcanjo,SP,SE,32943,3,"Pequenas, renda média-baixa, volume intermediário"
+3550308,São Paulo,SP,SE,11911337,2,Grandes cidades
+3550407,São Pedro,SP,SE,40054,1,"Pequenas, renda alta, volume médio"
+3550605,São Roque,SP,SE,81387,2,Grandes cidades
+3550704,São Sebastião,SP,SE,84514,1,"Pequenas, renda alta, volume médio"
+3551009,São Vicente,SP,SE,338253,2,Grandes cidades
+3551504,Serrana,SP,SE,45734,3,"Pequenas, renda média-baixa, volume intermediário"
+3551603,Serra Negra,SP,SE,31155,1,"Pequenas, renda alta, volume médio"
+3551702,Sertãozinho,SP,SE,132692,2,Grandes cidades
+3552106,Socorro,SP,SE,41633,1,"Pequenas, renda alta, volume médio"
+3552205,Sorocaba,SP,SE,766390,2,Grandes cidades
+3552403,Sumaré,SP,SE,292307,2,Grandes cidades
+3552502,Suzano,SP,SE,321600,2,Grandes cidades
+3552809,Taboão da Serra,SP,SE,286201,2,Grandes cidades
+3553302,Tambaú,SP,SE,21620,1,"Pequenas, renda alta, volume médio"
+3553401,Tanabi,SP,SE,26116,1,"Pequenas, renda alta, volume médio"
+3553708,Taquaritinga,SP,SE,53212,1,"Pequenas, renda alta, volume médio"
+3553807,Taquarituba,SP,SE,24995,1,"Pequenas, renda alta, volume médio"
+3554003,Tatuí,SP,SE,129640,2,Grandes cidades
+3554102,Taubaté,SP,SE,323380,2,Grandes cidades
+3554300,Teodoro Sampaio,SP,SE,22622,1,"Pequenas, renda alta, volume médio"
+3554508,Tietê,SP,SE,38749,1,"Pequenas, renda alta, volume médio"
+3554805,Tremembé,SP,SE,53734,3,"Pequenas, renda média-baixa, volume intermediário"
+3555000,Tupã,SP,SE,65447,1,"Pequenas, renda alta, volume médio"
+3555406,Ubatuba,SP,SE,97541,1,"Pequenas, renda alta, volume médio"
+3556206,Valinhos,SP,SE,132862,2,Grandes cidades
+3556305,Valparaíso,SP,SE,24830,1,"Pequenas, renda alta, volume médio"
+3556404,Vargem Grande do Sul,SP,SE,41283,1,"Pequenas, renda alta, volume médio"
+3556453,Vargem Grande Paulista,SP,SE,52574,1,"Pequenas, renda alta, volume médio"
+3556503,Várzea Paulista,SP,SE,119923,2,Grandes cidades
+3556701,Vinhedo,SP,SE,79477,1,"Pequenas, renda alta, volume médio"
+3557006,Votorantim,SP,SE,134103,2,Grandes cidades
+3557105,Votuporanga,SP,SE,100935,1,"Pequenas, renda alta, volume médio"
+4100400,Almirante Tamandaré,PR,S,127031,2,Grandes cidades
+4101002,Ampére,PR,S,20479,1,"Pequenas, renda alta, volume médio"
+4101408,Apucarana,PR,S,135481,2,Grandes cidades
+4101507,Arapongas,PR,S,125767,2,Grandes cidades
+4101606,Arapoti,PR,S,26321,1,"Pequenas, renda alta, volume médio"
+4101804,Araucária,PR,S,164291,2,Grandes cidades
+4102000,Assis Chateaubriand,PR,S,38591,1,"Pequenas, renda alta, volume médio"
+4102109,Astorga,PR,S,26262,1,"Pequenas, renda alta, volume médio"
+4102406,Bandeirantes,PR,S,31690,1,"Pequenas, renda alta, volume médio"
+4103453,Cafelândia,PR,S,20411,1,"Pequenas, renda alta, volume médio"
+4103602,Cambará,PR,S,23352,1,"Pequenas, renda alta, volume médio"
+4103701,Cambé,PR,S,111553,2,Grandes cidades
+4104006,Campina Grande do Sul,PR,S,51154,1,"Pequenas, renda alta, volume médio"
+4104204,Campo Largo,PR,S,146002,2,Grandes cidades
+4104253,Campo Magro,PR,S,32227,3,"Pequenas, renda média-baixa, volume intermediário"
+4104303,Campo Mourão,PR,S,104881,2,Grandes cidades
+4104501,Capanema,PR,S,21208,1,"Pequenas, renda alta, volume médio"
+4104659,Carambeí,PR,S,24721,1,"Pequenas, renda alta, volume médio"
+4104808,Cascavel,PR,S,372026,2,Grandes cidades
+4104907,Castro,PR,S,76015,2,Grandes cidades
+4105409,Chopinzinho,PR,S,21690,1,"Pequenas, renda alta, volume médio"
+4105508,Cianorte,PR,S,83579,1,"Pequenas, renda alta, volume médio"
+4105805,Colombo,PR,S,242698,2,Grandes cidades
+4105904,Colorado,PR,S,23347,1,"Pequenas, renda alta, volume médio"
+4106209,Contenda,PR,S,20205,3,"Pequenas, renda média-baixa, volume intermediário"
+4106407,Cornélio Procópio,PR,S,45614,1,"Pequenas, renda alta, volume médio"
+4106506,Coronel Vivida,PR,S,24107,1,"Pequenas, renda alta, volume médio"
+4106605,Cruzeiro do Oeste,PR,S,25071,1,"Pequenas, renda alta, volume médio"
+4106902,Curitiba,PR,S,1832183,2,Grandes cidades
+4107207,Dois Vizinhos,PR,S,48127,1,"Pequenas, renda alta, volume médio"
+4107652,Fazenda Rio Grande,PR,S,170123,2,Grandes cidades
+4108304,Foz do Iguaçu,PR,S,299112,2,Grandes cidades
+4108403,Francisco Beltrão,PR,S,103424,1,"Pequenas, renda alta, volume médio"
+4108601,Goioerê,PR,S,28895,1,"Pequenas, renda alta, volume médio"
+4108809,Guaíra,PR,S,33145,1,"Pequenas, renda alta, volume médio"
+4109401,Guarapuava,PR,S,190542,2,Grandes cidades
+4109609,Guaratuba,PR,S,45529,1,"Pequenas, renda alta, volume médio"
+4109708,Ibaiti,PR,S,29465,1,"Pequenas, renda alta, volume médio"
+4109807,Ibiporã,PR,S,53486,1,"Pequenas, renda alta, volume médio"
+4110102,Imbituva,PR,S,30940,1,"Pequenas, renda alta, volume médio"
+4110706,Irati,PR,S,61192,1,"Pequenas, renda alta, volume médio"
+4111258,Itaperuçu,PR,S,33763,3,"Pequenas, renda média-baixa, volume intermediário"
+4111506,Ivaiporã,PR,S,33619,1,"Pequenas, renda alta, volume médio"
+4111803,Jacarezinho,PR,S,41571,1,"Pequenas, renda alta, volume médio"
+4112009,Jaguariaíva,PR,S,36575,1,"Pequenas, renda alta, volume médio"
+4112108,Jandaia do Sul,PR,S,22000,1,"Pequenas, renda alta, volume médio"
+4113205,Lapa,PR,S,45877,1,"Pequenas, renda alta, volume médio"
+4113304,Laranjeiras do Sul,PR,S,33267,1,"Pequenas, renda alta, volume médio"
+4113502,Loanda,PR,S,24090,1,"Pequenas, renda alta, volume médio"
+4113700,Londrina,PR,S,584465,2,Grandes cidades
+4114104,Mandaguaçu,PR,S,35253,3,"Pequenas, renda média-baixa, volume intermediário"
+4114203,Mandaguari,PR,S,38564,1,"Pequenas, renda alta, volume médio"
+4114302,Mandirituba,PR,S,29437,3,"Pequenas, renda média-baixa, volume intermediário"
+4114609,Marechal Cândido Rondon,PR,S,59291,1,"Pequenas, renda alta, volume médio"
+4114807,Marialva,PR,S,45360,1,"Pequenas, renda alta, volume médio"
+4115200,Maringá,PR,S,432635,2,Grandes cidades
+4115705,Matinhos,PR,S,42671,3,"Pequenas, renda média-baixa, volume intermediário"
+4115804,Medianeira,PR,S,58681,1,"Pequenas, renda alta, volume médio"
+4116901,Nova Esperança,PR,S,27140,1,"Pequenas, renda alta, volume médio"
+4117305,Ortigueira,PR,S,24808,1,"Pequenas, renda alta, volume médio"
+4117503,Paiçandu,PR,S,49694,3,"Pequenas, renda média-baixa, volume intermediário"
+4117602,Palmas,PR,S,50564,1,"Pequenas, renda alta, volume médio"
+4117701,Palmeira,PR,S,35054,1,"Pequenas, renda alta, volume médio"
+4117909,Palotina,PR,S,37431,1,"Pequenas, renda alta, volume médio"
+4118204,Paranaguá,PR,S,150436,2,Grandes cidades
+4118402,Paranavaí,PR,S,96870,1,"Pequenas, renda alta, volume médio"
+4118501,Pato Branco,PR,S,99041,2,Grandes cidades
+4119152,Pinhais,PR,S,131857,2,Grandes cidades
+4119301,Pinhão,PR,S,30431,1,"Pequenas, renda alta, volume médio"
+4119400,Piraí do Sul,PR,S,23991,1,"Pequenas, renda alta, volume médio"
+4119509,Piraquara,PR,S,129035,2,Grandes cidades
+4119608,Pitanga,PR,S,34583,1,"Pequenas, renda alta, volume médio"
+4119905,Ponta Grossa,PR,S,378527,2,Grandes cidades
+4119954,Pontal do Paraná,PR,S,33730,3,"Pequenas, renda média-baixa, volume intermediário"
+4120606,Prudentópolis,PR,S,50988,1,"Pequenas, renda alta, volume médio"
+4120804,Quatro Barras,PR,S,25663,1,"Pequenas, renda alta, volume médio"
+4120903,Quedas do Iguaçu,PR,S,31431,1,"Pequenas, renda alta, volume médio"
+4121406,Realeza,PR,S,20276,1,"Pequenas, renda alta, volume médio"
+4121703,Reserva,PR,S,24856,3,"Pequenas, renda média-baixa, volume intermediário"
+4122206,Rio Branco do Sul,PR,S,40745,3,"Pequenas, renda média-baixa, volume intermediário"
+4122305,Rio Negro,PR,S,31954,1,"Pequenas, renda alta, volume médio"
+4122404,Rolândia,PR,S,76671,1,"Pequenas, renda alta, volume médio"
+4123501,Santa Helena,PR,S,26601,1,"Pequenas, renda alta, volume médio"
+4124053,Santa Terezinha de Itaipu,PR,S,25510,3,"Pequenas, renda média-baixa, volume intermediário"
+4124103,Santo Antônio da Platina,PR,S,45730,1,"Pequenas, renda alta, volume médio"
+4124400,Santo Antônio do Sudoeste,PR,S,25273,3,"Pequenas, renda média-baixa, volume intermediário"
+4125506,São José dos Pinhais,PR,S,353874,2,Grandes cidades
+4125605,São Mateus do Sul,PR,S,43558,1,"Pequenas, renda alta, volume médio"
+4125704,São Miguel do Iguaçu,PR,S,30624,1,"Pequenas, renda alta, volume médio"
+4126256,Sarandi,PR,S,130211,2,Grandes cidades
+4126603,Siqueira Campos,PR,S,24299,1,"Pequenas, renda alta, volume médio"
+4127106,Telêmaco Borba,PR,S,77798,2,Grandes cidades
+4127502,Tibagi,PR,S,20408,1,"Pequenas, renda alta, volume médio"
+4127700,Toledo,PR,S,162658,2,Grandes cidades
+4128005,Ubiratã,PR,S,25928,1,"Pequenas, renda alta, volume médio"
+4128104,Umuarama,PR,S,124077,1,"Pequenas, renda alta, volume médio"
+4128203,União da Vitória,PR,S,56701,1,"Pequenas, renda alta, volume médio"
+4201307,Araquari,SC,S,53939,1,"Pequenas, renda alta, volume médio"
+4201406,Araranguá,SC,S,77625,1,"Pequenas, renda alta, volume médio"
+4202008,Balneário Camboriú,SC,S,154525,2,Grandes cidades
+4202107,Barra Velha,SC,S,54854,2,Grandes cidades
+4202305,Biguaçu,SC,S,85472,2,Grandes cidades
+4202404,Blumenau,SC,S,390371,2,Grandes cidades
+4202453,Bombinhas,SC,S,29722,3,"Pequenas, renda média-baixa, volume intermediário"
+4202800,Braço do Norte,SC,S,36426,1,"Pequenas, renda alta, volume médio"
+4202909,Brusque,SC,S,158593,2,Grandes cidades
+4203006,Caçador,SC,S,76591,2,Grandes cidades
+4203204,Camboriú,SC,S,121040,2,Grandes cidades
+4203600,Campos Novos,SC,S,39429,1,"Pequenas, renda alta, volume médio"
+4203808,Canoinhas,SC,S,57169,1,"Pequenas, renda alta, volume médio"
+4203907,Capinzal,SC,S,24647,1,"Pequenas, renda alta, volume médio"
+4203956,Capivari de Baixo,SC,S,25226,3,"Pequenas, renda média-baixa, volume intermediário"
+4204202,Chapecó,SC,S,289170,2,Grandes cidades
+4204301,Concórdia,SC,S,88402,1,"Pequenas, renda alta, volume médio"
+4204608,Criciúma,SC,S,229333,2,Grandes cidades
+4204806,Curitibanos,SC,S,41964,1,"Pequenas, renda alta, volume médio"
+4205407,Florianópolis,SC,S,598370,2,Grandes cidades
+4205456,Forquilhinha,SC,S,35582,1,"Pequenas, renda alta, volume médio"
+4205506,Fraiburgo,SC,S,33969,1,"Pequenas, renda alta, volume médio"
+4205704,Garopaba,SC,S,35153,3,"Pequenas, renda média-baixa, volume intermediário"
+4205803,Garuva,SC,S,20313,1,"Pequenas, renda alta, volume médio"
+4205902,Gaspar,SC,S,79645,2,Grandes cidades
+4206306,Guabiruba,SC,S,27195,1,"Pequenas, renda alta, volume médio"
+4206504,Guaramirim,SC,S,52093,1,"Pequenas, renda alta, volume médio"
+4206702,Herval d'Oeste,SC,S,22271,3,"Pequenas, renda média-baixa, volume intermediário"
+4206900,Ibirama,SC,S,21132,1,"Pequenas, renda alta, volume médio"
+4207007,Içara,SC,S,64717,1,"Pequenas, renda alta, volume médio"
+4207304,Imbituba,SC,S,58381,1,"Pequenas, renda alta, volume médio"
+4207502,Indaial,SC,S,79523,2,Grandes cidades
+4208104,Itaiópolis,SC,S,23063,1,"Pequenas, renda alta, volume médio"
+4208203,Itajaí,SC,S,302247,2,Grandes cidades
+4208302,Itapema,SC,S,88842,2,Grandes cidades
+4208450,Itapoá,SC,S,37488,1,"Pequenas, renda alta, volume médio"
+4208500,Ituporanga,SC,S,28897,1,"Pequenas, renda alta, volume médio"
+4208807,Jaguaruna,SC,S,21850,1,"Pequenas, renda alta, volume médio"
+4208906,Jaraguá do Sul,SC,S,203204,2,Grandes cidades
+4209003,Joaçaba,SC,S,32103,1,"Pequenas, renda alta, volume médio"
+4209102,Joinville,SC,S,673980,2,Grandes cidades
+4209300,Lages,SC,S,173278,2,Grandes cidades
+4209409,Laguna,SC,S,44126,1,"Pequenas, renda alta, volume médio"
+4210100,Mafra,SC,S,57501,1,"Pequenas, renda alta, volume médio"
+4210506,Maravilha,SC,S,31318,1,"Pequenas, renda alta, volume médio"
+4211306,Navegantes,SC,S,98421,2,Grandes cidades
+4211702,Orleans,SC,S,24901,1,"Pequenas, renda alta, volume médio"
+4211900,Palhoça,SC,S,261287,2,Grandes cidades
+4212502,Penha,SC,S,37775,1,"Pequenas, renda alta, volume médio"
+4212809,Balneário Piçarras,SC,S,31604,1,"Pequenas, renda alta, volume médio"
+4212908,Pinhalzinho,SC,S,24419,1,"Pequenas, renda alta, volume médio"
+4213203,Pomerode,SC,S,37602,1,"Pequenas, renda alta, volume médio"
+4213500,Porto Belo,SC,S,32615,1,"Pequenas, renda alta, volume médio"
+4213609,Porto União,SC,S,33657,1,"Pequenas, renda alta, volume médio"
+4214003,Presidente Getúlio,SC,S,22226,1,"Pequenas, renda alta, volume médio"
+4214805,Rio do Sul,SC,S,78666,1,"Pequenas, renda alta, volume médio"
+4215000,Rio Negrinho,SC,S,40096,1,"Pequenas, renda alta, volume médio"
+4215703,Santo Amaro da Imperatriz,SC,S,30790,1,"Pequenas, renda alta, volume médio"
+4215802,São Bento do Sul,SC,S,88401,1,"Pequenas, renda alta, volume médio"
+4216206,São Francisco do Sul,SC,S,57649,1,"Pequenas, renda alta, volume médio"
+4216305,São João Batista,SC,S,35926,1,"Pequenas, renda alta, volume médio"
+4216503,São Joaquim,SC,S,27109,1,"Pequenas, renda alta, volume médio"
+4216602,São José,SC,S,301218,2,Grandes cidades
+4216909,São Lourenço do Oeste,SC,S,26340,1,"Pequenas, renda alta, volume médio"
+4217204,São Miguel do Oeste,SC,S,48490,1,"Pequenas, renda alta, volume médio"
+4217402,Schroeder,SC,S,22098,1,"Pequenas, renda alta, volume médio"
+4217709,Sombrio,SC,S,32040,1,"Pequenas, renda alta, volume médio"
+4218004,Tijucas,SC,S,60560,1,"Pequenas, renda alta, volume médio"
+4218202,Timbó,SC,S,50613,1,"Pequenas, renda alta, volume médio"
+4218301,Três Barras,SC,S,20674,1,"Pequenas, renda alta, volume médio"
+4218707,Tubarão,SC,S,117924,2,Grandes cidades
+4219002,Urussanga,SC,S,21539,1,"Pequenas, renda alta, volume médio"
+4219309,Videira,SC,S,59839,1,"Pequenas, renda alta, volume médio"
+4219507,Xanxerê,SC,S,55573,1,"Pequenas, renda alta, volume médio"
+4219705,Xaxim,SC,S,35058,1,"Pequenas, renda alta, volume médio"
+4300406,Alegrete,RS,S,74285,1,"Pequenas, renda alta, volume médio"
+4300604,Alvorada,RS,S,194061,2,Grandes cidades
+4301008,Arroio do Meio,RS,S,22524,1,"Pequenas, renda alta, volume médio"
+4301602,Bagé,RS,S,121929,2,Grandes cidades
+4302105,Bento Gonçalves,RS,S,127980,2,Grandes cidades
+4302808,Caçapava do Sul,RS,S,33501,1,"Pequenas, renda alta, volume médio"
+4303004,Cachoeira do Sul,RS,S,82222,2,Grandes cidades
+4303103,Cachoeirinha,RS,S,141506,2,Grandes cidades
+4303509,Camaquã,RS,S,63961,1,"Pequenas, renda alta, volume médio"
+4303905,Campo Bom,RS,S,64720,1,"Pequenas, renda alta, volume médio"
+4304200,Candelária,RS,S,29775,1,"Pequenas, renda alta, volume médio"
+4304408,Canela,RS,S,50717,1,"Pequenas, renda alta, volume médio"
+4304507,Canguçu,RS,S,50968,0,"Pequenas, baixa renda, baixo volume"
+4304606,Canoas,RS,S,359845,2,Grandes cidades
+4304630,Capão da Canoa,RS,S,66237,1,"Pequenas, renda alta, volume médio"
+4304663,Capão do Leão,RS,S,27416,3,"Pequenas, renda média-baixa, volume intermediário"
+4304705,Carazinho,RS,S,63671,1,"Pequenas, renda alta, volume médio"
+4304804,Carlos Barbosa,RS,S,31586,1,"Pequenas, renda alta, volume médio"
+4305108,Caxias do Sul,RS,S,479604,2,Grandes cidades
+4305355,Charqueadas,RS,S,36110,1,"Pequenas, renda alta, volume médio"
+4306106,Cruz Alta,RS,S,60453,1,"Pequenas, renda alta, volume médio"
+4306403,Dois Irmãos,RS,S,31805,1,"Pequenas, renda alta, volume médio"
+4306601,Dom Pedrito,RS,S,38080,1,"Pequenas, renda alta, volume médio"
+4306767,Eldorado do Sul,RS,S,41013,1,"Pequenas, renda alta, volume médio"
+4306809,Encantado,RS,S,23521,1,"Pequenas, renda alta, volume médio"
+4306908,Encruzilhada do Sul,RS,S,24275,1,"Pequenas, renda alta, volume médio"
+4307005,Erechim,RS,S,109610,1,"Pequenas, renda alta, volume médio"
+4307609,Estância Velha,RS,S,49500,1,"Pequenas, renda alta, volume médio"
+4307708,Esteio,RS,S,78143,1,"Pequenas, renda alta, volume médio"
+4307807,Estrela,RS,S,33263,1,"Pequenas, renda alta, volume médio"
+4307906,Farroupilha,RS,S,72553,1,"Pequenas, renda alta, volume médio"
+4308201,Flores da Cunha,RS,S,32015,1,"Pequenas, renda alta, volume médio"
+4308508,Frederico Westphalen,RS,S,33726,1,"Pequenas, renda alta, volume médio"
+4308607,Garibaldi,RS,S,35563,1,"Pequenas, renda alta, volume médio"
+4309100,Gramado,RS,S,41706,1,"Pequenas, renda alta, volume médio"
+4309209,Gravataí,RS,S,275432,2,Grandes cidades
+4309308,Guaíba,RS,S,95946,2,Grandes cidades
+4309407,Guaporé,RS,S,26168,1,"Pequenas, renda alta, volume médio"
+4310009,Ibirubá,RS,S,22106,1,"Pequenas, renda alta, volume médio"
+4310108,Igrejinha,RS,S,34777,1,"Pequenas, renda alta, volume médio"
+4310207,Ijuí,RS,S,87849,1,"Pequenas, renda alta, volume médio"
+4310330,Imbé,RS,S,28029,1,"Pequenas, renda alta, volume médio"
+4310603,Itaqui,RS,S,36811,1,"Pequenas, renda alta, volume médio"
+4310801,Ivoti,RS,S,23567,1,"Pequenas, renda alta, volume médio"
+4311007,Jaguarão,RS,S,27396,1,"Pequenas, renda alta, volume médio"
+4311304,Lagoa Vermelha,RS,S,28622,1,"Pequenas, renda alta, volume médio"
+4311403,Lajeado,RS,S,96883,1,"Pequenas, renda alta, volume médio"
+4311809,Marau,RS,S,46750,1,"Pequenas, renda alta, volume médio"
+4312401,Montenegro,RS,S,66353,1,"Pequenas, renda alta, volume médio"
+4313060,Nova Hartz,RS,S,20559,1,"Pequenas, renda alta, volume médio"
+4313201,Nova Petrópolis,RS,S,23934,1,"Pequenas, renda alta, volume médio"
+4313300,Nova Prata,RS,S,26638,1,"Pequenas, renda alta, volume médio"
+4313375,Nova Santa Rita,RS,S,30190,1,"Pequenas, renda alta, volume médio"
+4313409,Novo Hamburgo,RS,S,235801,2,Grandes cidades
+4313508,Osório,RS,S,49000,1,"Pequenas, renda alta, volume médio"
+4313706,Palmeira das Missões,RS,S,34227,1,"Pequenas, renda alta, volume médio"
+4313904,Panambi,RS,S,45103,1,"Pequenas, renda alta, volume médio"
+4314050,Parobé,RS,S,53569,1,"Pequenas, renda alta, volume médio"
+4314100,Passo Fundo,RS,S,214815,2,Grandes cidades
+4314407,Pelotas,RS,S,336150,2,Grandes cidades
+4314803,Portão,RS,S,35274,1,"Pequenas, renda alta, volume médio"
+4314902,Porto Alegre,RS,S,1388791,2,Grandes cidades
+4315305,Quaraí,RS,S,23995,1,"Pequenas, renda alta, volume médio"
+4315602,Rio Grande,RS,S,198935,2,Grandes cidades
+4315701,Rio Pardo,RS,S,35641,3,"Pequenas, renda média-baixa, volume intermediário"
+4316006,Rolante,RS,S,21753,1,"Pequenas, renda alta, volume médio"
+4316402,Rosário do Sul,RS,S,37673,1,"Pequenas, renda alta, volume médio"
+4316808,Santa Cruz do Sul,RS,S,138273,1,"Pequenas, renda alta, volume médio"
+4316907,Santa Maria,RS,S,282397,2,Grandes cidades
+4317103,Sant'Ana do Livramento,RS,S,87330,1,"Pequenas, renda alta, volume médio"
+4317202,Santa Rosa,RS,S,79489,1,"Pequenas, renda alta, volume médio"
+4317301,Santa Vitória do Palmar,RS,S,31965,1,"Pequenas, renda alta, volume médio"
+4317400,Santiago,RS,S,50336,1,"Pequenas, renda alta, volume médio"
+4317509,Santo Ângelo,RS,S,79146,1,"Pequenas, renda alta, volume médio"
+4317608,Santo Antônio da Patrulha,RS,S,44431,1,"Pequenas, renda alta, volume médio"
+4318002,São Borja,RS,S,61311,2,Grandes cidades
+4318200,São Francisco de Paula,RS,S,22388,1,"Pequenas, renda alta, volume médio"
+4318309,São Gabriel,RS,S,60090,1,"Pequenas, renda alta, volume médio"
+4318408,São Jerônimo,RS,S,21412,0,"Pequenas, baixa renda, baixo volume"
+4318507,São José do Norte,RS,S,26248,1,"Pequenas, renda alta, volume médio"
+4318705,São Leopoldo,RS,S,225738,2,Grandes cidades
+4318804,São Lourenço do Sul,RS,S,43278,0,"Pequenas, baixa renda, baixo volume"
+4318903,São Luiz Gonzaga,RS,S,35865,1,"Pequenas, renda alta, volume médio"
+4319000,São Marcos,RS,S,21549,1,"Pequenas, renda alta, volume médio"
+4319505,São Sebastião do Caí,RS,S,24898,1,"Pequenas, renda alta, volume médio"
+4319604,São Sepé,RS,S,21551,1,"Pequenas, renda alta, volume médio"
+4319901,Sapiranga,RS,S,77935,2,Grandes cidades
+4320008,Sapucaia do Sul,RS,S,136573,2,Grandes cidades
+4320107,Sarandi,RS,S,23374,1,"Pequenas, renda alta, volume médio"
+4320800,Soledade,RS,S,30958,1,"Pequenas, renda alta, volume médio"
+4320909,Tapejara,RS,S,25257,1,"Pequenas, renda alta, volume médio"
+4321204,Taquara,RS,S,54353,1,"Pequenas, renda alta, volume médio"
+4321303,Taquari,RS,S,25963,1,"Pequenas, renda alta, volume médio"
+4321451,Teutônia,RS,S,34024,1,"Pequenas, renda alta, volume médio"
+4321501,Torres,RS,S,43346,1,"Pequenas, renda alta, volume médio"
+4321600,Tramandaí,RS,S,56432,3,"Pequenas, renda média-baixa, volume intermediário"
+4321709,Três Coroas,RS,S,24428,1,"Pequenas, renda alta, volume médio"
+4321808,Três de Maio,RS,S,25466,1,"Pequenas, renda alta, volume médio"
+4321907,Três Passos,RS,S,26304,1,"Pequenas, renda alta, volume médio"
+4322004,Triunfo,RS,S,28435,1,"Pequenas, renda alta, volume médio"
+4322202,Tupanciretã,RS,S,20324,1,"Pequenas, renda alta, volume médio"
+4322400,Uruguaiana,RS,S,120818,2,Grandes cidades
+4322509,Vacaria,RS,S,66147,1,"Pequenas, renda alta, volume médio"
+4322608,Venâncio Aires,RS,S,70842,1,"Pequenas, renda alta, volume médio"
+4322707,Vera Cruz,RS,S,27671,1,"Pequenas, renda alta, volume médio"
+4322806,Veranópolis,RS,S,24554,1,"Pequenas, renda alta, volume médio"
+4323002,Viamão,RS,S,231994,2,Grandes cidades
+5000609,Amambai,MS,CO,42071,1,"Pequenas, renda alta, volume médio"
+5000708,Anastácio,MS,CO,24820,1,"Pequenas, renda alta, volume médio"
+5001003,Aparecida do Taboado,MS,CO,30189,1,"Pequenas, renda alta, volume médio"
+5001102,Aquidauana,MS,CO,48810,3,"Pequenas, renda média-baixa, volume intermediário"
+5001904,Bataguassu,MS,CO,24430,1,"Pequenas, renda alta, volume médio"
+5002100,Bela Vista,MS,CO,21800,1,"Pequenas, renda alta, volume médio"
+5002209,Bonito,MS,CO,25294,1,"Pequenas, renda alta, volume médio"
+5002407,Caarapó,MS,CO,33074,1,"Pequenas, renda alta, volume médio"
+5002704,Campo Grande,MS,CO,970843,2,Grandes cidades
+5002902,Cassilândia,MS,CO,21581,1,"Pequenas, renda alta, volume médio"
+5002951,Chapadão do Sul,MS,CO,35384,1,"Pequenas, renda alta, volume médio"
+5003207,Corumbá,MS,CO,96334,2,Grandes cidades
+5003256,Costa Rica,MS,CO,29292,1,"Pequenas, renda alta, volume médio"
+5003306,Coxim,MS,CO,33488,1,"Pequenas, renda alta, volume médio"
+5003702,Dourados,MS,CO,266950,2,Grandes cidades
+5003801,Fátima do Sul,MS,CO,21615,1,"Pequenas, renda alta, volume médio"
+5004502,Itaporã,MS,CO,25732,1,"Pequenas, renda alta, volume médio"
+5004601,Itaquiraí,MS,CO,20122,1,"Pequenas, renda alta, volume médio"
+5004700,Ivinhema,MS,CO,30371,1,"Pequenas, renda alta, volume médio"
+5005004,Jardim,MS,CO,24499,1,"Pequenas, renda alta, volume médio"
+5005202,Ladário,MS,CO,24631,3,"Pequenas, renda média-baixa, volume intermediário"
+5005400,Maracaju,MS,CO,48564,1,"Pequenas, renda alta, volume médio"
+5005608,Miranda,MS,CO,26535,1,"Pequenas, renda alta, volume médio"
+5005681,Mundo Novo,MS,CO,20229,1,"Pequenas, renda alta, volume médio"
+5005707,Naviraí,MS,CO,53307,1,"Pequenas, renda alta, volume médio"
+5006002,Nova Alvorada do Sul,MS,CO,23747,1,"Pequenas, renda alta, volume médio"
+5006200,Nova Andradina,MS,CO,51081,1,"Pequenas, renda alta, volume médio"
+5006309,Paranaíba,MS,CO,42728,1,"Pequenas, renda alta, volume médio"
+5006606,Ponta Porã,MS,CO,99572,2,Grandes cidades
+5007109,Ribas do Rio Pardo,MS,CO,24300,1,"Pequenas, renda alta, volume médio"
+5007208,Rio Brilhante,MS,CO,40880,1,"Pequenas, renda alta, volume médio"
+5007406,Rio Verde de Mato Grosso,MS,CO,20513,1,"Pequenas, renda alta, volume médio"
+5007695,São Gabriel do Oeste,MS,CO,32696,1,"Pequenas, renda alta, volume médio"
+5007901,Sidrolândia,MS,CO,50079,1,"Pequenas, renda alta, volume médio"
+5008305,Três Lagoas,MS,CO,145514,2,Grandes cidades
+5100201,Água Boa,MT,CO,32876,1,"Pequenas, renda alta, volume médio"
+5100250,Alta Floresta,MT,CO,63017,1,"Pequenas, renda alta, volume médio"
+5101407,Aripuanã,MT,CO,27101,1,"Pequenas, renda alta, volume médio"
+5101704,Barra do Bugres,MT,CO,29238,1,"Pequenas, renda alta, volume médio"
+5101803,Barra do Garças,MT,CO,75524,1,"Pequenas, renda alta, volume médio"
+5102504,Cáceres,MT,CO,91908,2,Grandes cidades
+5102637,Campo Novo do Parecis,MT,CO,53393,1,"Pequenas, renda alta, volume médio"
+5102678,Campo Verde,MT,CO,51969,1,"Pequenas, renda alta, volume médio"
+5102702,Canarana,MT,CO,28985,1,"Pequenas, renda alta, volume médio"
+5103205,Colíder,MT,CO,32099,1,"Pequenas, renda alta, volume médio"
+5103254,Colniza,MT,CO,25963,0,"Pequenas, baixa renda, baixo volume"
+5103353,Confresa,MT,CO,39368,1,"Pequenas, renda alta, volume médio"
+5103403,Cuiabá,MT,CO,698917,2,Grandes cidades
+5103502,Diamantino,MT,CO,22766,1,"Pequenas, renda alta, volume médio"
+5104104,Guarantã do Norte,MT,CO,31092,1,"Pequenas, renda alta, volume médio"
+5104807,Jaciara,MT,CO,30044,1,"Pequenas, renda alta, volume médio"
+5105101,Juara,MT,CO,36276,1,"Pequenas, renda alta, volume médio"
+5105150,Juína,MT,CO,48987,1,"Pequenas, renda alta, volume médio"
+5105259,Lucas do Rio Verde,MT,CO,99291,1,"Pequenas, renda alta, volume médio"
+5105606,Matupá,MT,CO,22497,1,"Pequenas, renda alta, volume médio"
+5105622,Mirassol d'Oeste,MT,CO,27763,1,"Pequenas, renda alta, volume médio"
+5106224,Nova Mutum,MT,CO,65663,1,"Pequenas, renda alta, volume médio"
+5106257,Nova Xavantina,MT,CO,26340,1,"Pequenas, renda alta, volume médio"
+5106307,Paranatinga,MT,CO,29528,1,"Pequenas, renda alta, volume médio"
+5106422,Peixoto de Azevedo,MT,CO,33907,1,"Pequenas, renda alta, volume médio"
+5106505,Poconé,MT,CO,31138,1,"Pequenas, renda alta, volume médio"
+5106752,Pontes e Lacerda,MT,CO,56720,1,"Pequenas, renda alta, volume médio"
+5107008,Poxoréu,MT,CO,25614,1,"Pequenas, renda alta, volume médio"
+5107040,Primavera do Leste,MT,CO,99053,1,"Pequenas, renda alta, volume médio"
+5107065,Querência,MT,CO,32368,1,"Pequenas, renda alta, volume médio"
+5107602,Rondonópolis,MT,CO,268202,2,Grandes cidades
+5107875,Sapezal,MT,CO,33520,1,"Pequenas, renda alta, volume médio"
+5107909,Sinop,MT,CO,231452,2,Grandes cidades
+5107925,Sorriso,MT,CO,128727,2,Grandes cidades
+5107958,Tangará da Serra,MT,CO,116637,2,Grandes cidades
+5108402,Várzea Grande,MT,CO,323172,2,Grandes cidades
+5200050,Abadia de Goiás,GO,CO,22918,1,"Pequenas, renda alta, volume médio"
+5200134,Acreúna,GO,CO,22161,1,"Pequenas, renda alta, volume médio"
+5200258,Águas Lindas de Goiás,GO,CO,249978,2,Grandes cidades
+5200308,Alexânia,GO,CO,28474,1,"Pequenas, renda alta, volume médio"
+5201108,Anápolis,GO,CO,424647,2,Grandes cidades
+5201405,Aparecida de Goiânia,GO,CO,560996,2,Grandes cidades
+5203302,Bela Vista de Goiás,GO,CO,38010,1,"Pequenas, renda alta, volume médio"
+5203500,Bom Jesus de Goiás,GO,CO,25145,1,"Pequenas, renda alta, volume médio"
+5204508,Caldas Novas,GO,CO,108805,1,"Pequenas, renda alta, volume médio"
+5205109,Catalão,GO,CO,124683,2,Grandes cidades
+5205406,Ceres,GO,CO,22655,1,"Pequenas, renda alta, volume médio"
+5205497,Cidade Ocidental,GO,CO,104114,3,"Pequenas, renda média-baixa, volume intermediário"
+5205513,Cocalzinho de Goiás,GO,CO,27741,3,"Pequenas, renda média-baixa, volume intermediário"
+5206206,Cristalina,GO,CO,67922,2,Grandes cidades
+5208004,Formosa,GO,CO,122613,1,"Pequenas, renda alta, volume médio"
+5208608,Goianésia,GO,CO,78980,1,"Pequenas, renda alta, volume médio"
+5208707,Goiânia,GO,CO,1511709,2,Grandes cidades
+5208806,Goianira,GO,CO,84170,3,"Pequenas, renda média-baixa, volume intermediário"
+5208905,Goiás,GO,CO,24113,1,"Pequenas, renda alta, volume médio"
+5209101,Goiatuba,GO,CO,37187,1,"Pequenas, renda alta, volume médio"
+5209200,Guapó,GO,CO,21373,1,"Pequenas, renda alta, volume médio"
+5209705,Hidrolândia,GO,CO,31328,1,"Pequenas, renda alta, volume médio"
+5210000,Inhumas,GO,CO,54133,1,"Pequenas, renda alta, volume médio"
+5210109,Ipameri,GO,CO,26282,1,"Pequenas, renda alta, volume médio"
+5210208,Iporá,GO,CO,37575,1,"Pequenas, renda alta, volume médio"
+5210406,Itaberaí,GO,CO,48247,1,"Pequenas, renda alta, volume médio"
+5210901,Itapaci,GO,CO,22068,0,"Pequenas, baixa renda, baixo volume"
+5211206,Itapuranga,GO,CO,26532,0,"Pequenas, baixa renda, baixo volume"
+5211503,Itumbiara,GO,CO,114331,1,"Pequenas, renda alta, volume médio"
+5211800,Jaraguá,GO,CO,46835,1,"Pequenas, renda alta, volume médio"
+5211909,Jataí,GO,CO,112835,1,"Pequenas, renda alta, volume médio"
+5212501,Luziânia,GO,CO,223596,2,Grandes cidades
+5213087,Minaçu,GO,CO,26301,1,"Pequenas, renda alta, volume médio"
+5213103,Mineiros,GO,CO,76188,2,Grandes cidades
+5213806,Morrinhos,GO,CO,54995,1,"Pequenas, renda alta, volume médio"
+5214507,Nerópolis,GO,CO,34826,1,"Pequenas, renda alta, volume médio"
+5214606,Niquelândia,GO,CO,33329,1,"Pequenas, renda alta, volume médio"
+5215231,Novo Gama,GO,CO,108219,3,"Pequenas, renda média-baixa, volume intermediário"
+5215603,Padre Bernardo,GO,CO,37709,3,"Pequenas, renda média-baixa, volume intermediário"
+5215702,Palmeiras de Goiás,GO,CO,34985,1,"Pequenas, renda alta, volume médio"
+5217104,Piracanjuba,GO,CO,25436,1,"Pequenas, renda alta, volume médio"
+5217302,Pirenópolis,GO,CO,28292,3,"Pequenas, renda média-baixa, volume intermediário"
+5217401,Pires do Rio,GO,CO,33974,1,"Pequenas, renda alta, volume médio"
+5217609,Planaltina,GO,CO,113950,2,Grandes cidades
+5218003,Porangatu,GO,CO,45620,1,"Pequenas, renda alta, volume médio"
+5218300,Posse,GO,CO,36517,3,"Pequenas, renda média-baixa, volume intermediário"
+5218508,Quirinópolis,GO,CO,50665,1,"Pequenas, renda alta, volume médio"
+5218805,Rio Verde,GO,CO,244881,2,Grandes cidades
+5218904,Rubiataba,GO,CO,20239,1,"Pequenas, renda alta, volume médio"
+5219308,Santa Helena de Goiás,GO,CO,39719,1,"Pequenas, renda alta, volume médio"
+5219753,Santo Antônio do Descoberto,GO,CO,75814,3,"Pequenas, renda média-baixa, volume intermediário"
+5220108,São Luís de Montes Belos,GO,CO,35539,1,"Pequenas, renda alta, volume médio"
+5220207,São Miguel do Araguaia,GO,CO,22001,1,"Pequenas, renda alta, volume médio"
+5220454,Senador Canedo,GO,CO,180111,2,Grandes cidades
+5220603,Silvânia,GO,CO,23356,1,"Pequenas, renda alta, volume médio"
+5221403,Trindade,GO,CO,156197,2,Grandes cidades
+5221601,Uruaçu,GO,CO,44907,1,"Pequenas, renda alta, volume médio"
+5221858,Valparaíso de Goiás,GO,CO,223210,2,Grandes cidades
+5300108,Brasília,DF,CO,3009996,2,Grandes cidades

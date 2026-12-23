@@ -14,6 +14,7 @@ levariam horas. O COPY é o carregador em massa do PostgreSQL: o mesmo volume em
 
 from __future__ import annotations
 
+import html
 import io
 import logging
 from pathlib import Path
@@ -89,6 +90,8 @@ def montar_dim_posto(arquivos: list[Path], mapa: pd.DataFrame) -> pd.DataFrame:
     dim["primeira_coleta"] = g["primeira_coleta"].min()
     for col in ("bandeira", "cod_ibge", "bairro", "revenda", "cep"):
         dim[col] = dim[col].astype("string")
+    # A ANP grava "&" como "&amp;" nos nomes (ex.: "OLIVEIRA &amp; FREITAS LTDA"): desfazemos aqui.
+    dim["revenda"] = dim["revenda"].map(lambda x: html.unescape(x) if isinstance(x, str) else x)
     return dim.reset_index()[["cnpj", "revenda", "cod_ibge", "bairro", "cep", "bandeira", "primeira_coleta", "ultima_coleta"]]
 
 
@@ -127,6 +130,7 @@ def executar() -> dict:
 
         log.info("Criando índices e views...")
         rodar_sql(con, SQL / "ddl" / "03_indices.sql")
-        for view in sorted((SQL / "marts").glob("*.sql")):
+        # Só as views 0x (que dependem apenas de fato_preco). As demais são criadas pelo script 16.
+        for view in sorted((SQL / "marts").glob("0*.sql")):
             rodar_sql(con, view)
     return resumo

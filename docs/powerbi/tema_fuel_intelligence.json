@@ -1,0 +1,27 @@
+{
+  "name": "Fuel Intelligence",
+  "dataColors": ["#1f77b4", "#2ca02c", "#e08214", "#6baed6", "#a65c0b", "#9467bd", "#7f7f7f", "#d62728"],
+  "background": "#FFFFFF",
+  "foreground": "#1f2933",
+  "tableAccent": "#1f77b4",
+  "good": "#2ca02c",
+  "bad": "#d62728",
+  "neutral": "#7f7f7f",
+  "maximum": "#1f77b4",
+  "center": "#f2f2f2",
+  "minimum": "#c6dbef",
+  "textClasses": {
+    "title":   {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1f2933"},
+    "label":   {"fontFace": "Segoe UI", "fontSize": 10, "color": "#52606d"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1f2933"},
+    "header":  {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1f2933"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "title": [{"show": true, "fontSize": 12, "fontColor": {"solid": {"color": "#1f2933"}}}],
+      "border": [{"show": false}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F5F7FA"}}, "transparency": 0}]}}
+  }
+}

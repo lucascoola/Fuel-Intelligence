@@ -1,0 +1,44 @@
+﻿cod_ibge,grupo,anos_analisados,anos_com_alerta,razao_mediana,tipo,nome,uf,n_postos
+1504000,OTTO,6,5,0.04,estrutural,Limoeiro do Ajuru,PA,1.0
+1703867,DIESEL,8,6,114.44,estrutural,Cariri do Tocantins,TO,4.0
+1708254,DIESEL,8,7,203.09,estrutural,Tabocão,TO,0.0
+2307205,DIESEL,8,8,46.42,estrutural,Jati,CE,2.0
+2310605,DIESEL,8,7,27.63,estrutural,Penaforte,CE,4.0
+2806503,DIESEL,3,2,0.01,estrutural,Santa Rosa de Lima,SE,0.0
+2901700,DIESEL,8,7,25.6,estrutural,Antônio Cardoso,BA,2.0
+2911303,OTTO,8,5,0.18,estrutural,Gentio do Ouro,BA,4.0
+2916856,DIESEL,8,8,133.38,estrutural,Itatim,BA,14.0
+2933604,OTTO,8,5,0.18,estrutural,Xique-Xique,BA,11.0
+3103108,DIESEL,2,2,0.02,estrutural,Antônio Prado de Minas,MG,1.0
+3113008,OTTO,8,7,0.16,estrutural,Caraí,MG,3.0
+3116902,DIESEL,8,6,26.16,estrutural,Comendador Gomes,MG,3.0
+3119807,DIESEL,8,8,143.63,estrutural,Córrego Danta,MG,4.0
+3120409,OTTO,8,7,12.75,estrutural,Cristiano Otoni,MG,4.0
+3154705,DIESEL,8,8,73.68,estrutural,Ribeirão Vermelho,MG,5.0
+3160900,DIESEL,8,6,157.19,estrutural,São Brás do Suaçuí,MG,2.0
+3168101,DIESEL,8,8,78.73,estrutural,Tapira,MG,2.0
+3305406,DIESEL,8,6,20.62,estrutural,Sapucaia,RJ,11.0
+3504701,OTTO,8,5,0.15,estrutural,Balbinos,SP,1.0
+3515707,OTTO,8,7,0.18,estrutural,Ferraz de Vasconcelos,SP,11.0
+3521002,OTTO,8,5,0.28,estrutural,Iperó,SP,4.0
+3536109,OTTO,8,8,7.07,estrutural,Pardinho,SP,7.0
+3540754,DIESEL,8,8,0.01,estrutural,Potim,SP,1.0
+3540754,OTTO,8,8,0.05,estrutural,Potim,SP,1.0
+3544103,OTTO,8,8,0.09,estrutural,Rio Grande da Serra,SP,2.0
+4100400,OTTO,8,7,0.3,estrutural,Almirante Tamandaré,PR,8.0
+4104253,OTTO,8,7,0.25,estrutural,Campo Magro,PR,1.0
+4119509,OTTO,8,8,0.2,estrutural,Piraquara,PR,3.0
+4205191,DIESEL,8,7,13.28,estrutural,Ermo,SC,1.0
+4210407,OTTO,8,8,7.6,estrutural,Maracajá,SC,6.0
+4212304,OTTO,8,5,4.57,estrutural,Paulo Lopes,SC,5.0
+4213351,DIESEL,8,8,13.89,estrutural,Ponte Alta do Norte,SC,2.0
+4217253,OTTO,8,5,0.26,estrutural,São Pedro de Alcântara,SC,1.0
+4301859,DIESEL,6,5,0.01,estrutural,Barra do Guarita,RS,1.0
+4301958,DIESEL,8,5,30.12,estrutural,Barra Funda,RS,2.0
+4305439,OTTO,8,7,8.83,estrutural,Chuí,RS,6.0
+4314001,DIESEL,8,7,39.96,estrutural,Paraí,RS,3.0
+4316733,DIESEL,8,7,60.88,estrutural,Santa Cecília do Sul,RS,1.0
+4321469,DIESEL,8,7,34.79,estrutural,Tio Hugo,RS,3.0
+5005202,OTTO,8,5,0.23,estrutural,Ladário,MS,1.0
+5218102,DIESEL,8,5,38.79,estrutural,Portelândia,GO,2.0
+5221197,OTTO,8,7,8.04,estrutural,Terezópolis de Goiás,GO,6.0

@@ -1,9 +1,16 @@
-# Dependências da Etapa 1 (novas bibliotecas entram conforme as etapas avançam)
+# Dependências do projeto (instale com: pip install -r requirements.txt)
 requests==2.32.3
 pandas==2.2.3
 pyyaml==6.0.2
 tqdm==4.67.1
-tabulate==0.9.0      # usado por pandas.to_markdown no inventário
-pyarrow==18.1.0      # leitura e gravação de Parquet (Etapa 2)
-psycopg[binary]==3.2.3  # conexão com o PostgreSQL (Etapa 2)
-python-dotenv==1.0.1    # lê as credenciais do arquivo .env
+tabulate==0.9.0        # usado por pandas.to_markdown no inventário
+pyarrow==18.1.0        # leitura e gravação de Parquet
+psycopg[binary]==3.2.3 # conexão com o PostgreSQL
+python-dotenv==1.0.1   # lê as credenciais do arquivo .env
+pytest                 # testes automáticos
+matplotlib             # gráficos estáticos (Etapa 3)
+geopandas              # mapas (Etapa 3)
+scikit-learn           # anomalias e segmentação (Etapa 4)
+statsmodels            # previsão (Etapa 4)
+streamlit              # painel (Etapa 5)
+plotly                 # gráficos interativos do painel

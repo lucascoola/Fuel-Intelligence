@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 # Fuel Intelligence
 
 Plataforma de inteligência de mercado de combustíveis no Brasil, construída **só com dados públicos reais** (ANP, IBGE, Banco Central, CONFAZ e OpenStreetMap). O projeto cobre o ciclo completo de dados: coleta, engenharia, análise exploratória, modelagem, painel interativo e relatório em Power BI.
 
-> Painel Streamlit:(https://fuel-intelligence-v5mxanj2uztvamenk9ctyw.streamlit.app/) · Relatório Power BI: `powerbi/fuel_intelligence.pbix`
+> Painel Streamlit: [fuel-intelligence-v5mxanj2uztvamenk9ctyw.streamlit.app](https://fuel-intelligence-v5mxanj2uztvamenk9ctyw.streamlit.app/) · Relatório Power BI: `powerbi/fuel_intelligence.pbix`
 
 ## O que ele responde
 
@@ -70,8 +69,4 @@ Python 3.12 · Pandas · NumPy · PostgreSQL/PostGIS · Scikit-learn · statsmod
 
 ## Autor
 
-Lucas Eduardo Cancio Salvo · projeto de portfólio em análise de dados.
-=======
-# Fuel-Intelligence
-Objetivo do projeto  Construir uma plataforma que utilize dados públicos e reais para analisar o mercado brasileiro de combustíveis, identificando padrões, oportunidades comerciais, anomalias de preços, tendências e possíveis impactos tributários.
->>>>>>> f7fc1efbd19660b704bc24266cfe0b85fec0c6ce
+Lucas · projeto de portfólio em análise de dados.
